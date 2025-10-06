@@ -1,0 +1,2001 @@
+itinerary_id,origin_city,dest_city,origin_station,dest_station,company_name,company_mode,total_price,total_duration_min,total_legs,clicked,booked
+20001,Rome,Izmir,Istanbul Airport,Istanbul Airport,British Airways,Air,156.03,75,1,1,0
+20002,Munich,Rome,Rome Termini,Rome Termini,SNCF Voyages,Train,62.78,488,3,1,0
+20003,Izmir,Ankara,London Heathrow,London Heathrow,British Airways,Air,42.15,1045,1,1,0
+20004,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,104.08,956,2,1,0
+20005,Amsterdam,Rome,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,324.45,947,1,0,0
+20006,Amsterdam,Istanbul,Paris Gare de Lyon,Berlin HBF,Renfe,Train,323.17,774,3,1,0
+20007,Amsterdam,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,339.44,513,2,0,0
+20008,Madrid,Ankara,Madrid Barajas,London Heathrow,Air France,Air,221.68,74,2,1,0
+20009,Amsterdam,London,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,177.4,948,2,1,0
+20010,London,Munich,Rome Termini,Rome Termini,Trenitalia,Train,460.51,1132,1,0,0
+20011,Berlin,Izmir,Istanbul Airport,Istanbul Airport,Air France,Air,33.47,871,1,1,0
+20012,London,Rome,Rome Termini,Rome Termini,Renfe,Train,388.17,851,3,0,0
+20013,Berlin,London,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,270.99,627,3,0,0
+20014,Berlin,London,Berlin HBF,Paris Gare de Lyon,Renfe,Train,257.91,1124,1,0,0
+20015,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,440.25,657,2,1,0
+20016,Paris,Berlin,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,43.03,425,3,1,0
+20017,Munich,London,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,89.54,196,3,1,0
+20018,Amsterdam,Madrid,London Heathrow,Madrid Barajas,Turkish Airlines,Air,127.23,896,2,1,0
+20019,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,348.36,285,1,1,0
+20020,Rome,Berlin,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,443.49,112,1,1,0
+20021,Amsterdam,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,373.32,832,1,0,0
+20022,Berlin,Ankara,Munich ZOB,Munich ZOB,Kamil Koç,Bus,41.5,305,1,1,0
+20023,London,Madrid,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,301.65,1004,2,0,0
+20024,Istanbul,Rome,Berlin HBF,Rome Termini,Deutsche Bahn,Train,439.37,1060,3,0,1
+20025,Madrid,Istanbul,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,199.89,702,3,1,0
+20026,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,80.05,1166,1,1,0
+20027,Madrid,Ankara,Munich ZOB,Izmir Otogar,FlixBus,Bus,365.21,655,1,0,0
+20028,Ankara,Munich,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,369.7,89,3,1,0
+20029,Izmir,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,368.83,935,1,0,0
+20030,Rome,London,Rome Termini,Rome Termini,Renfe,Train,408.17,336,1,0,0
+20031,London,Paris,London Heathrow,London Heathrow,Air France,Air,55.96,86,2,1,0
+20032,Ankara,Madrid,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,467.18,555,1,0,0
+20033,Istanbul,Munich,Berlin HBF,Berlin HBF,Trenitalia,Train,468.93,519,1,0,0
+20034,Rome,Berlin,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,438.87,877,1,0,0
+20035,Berlin,Istanbul,Berlin HBF,Paris Gare de Lyon,Renfe,Train,496.67,780,3,0,0
+20036,Rome,Amsterdam,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,324.6,1178,1,0,0
+20037,Izmir,Rome,Izmir Otogar,Munich ZOB,FlixBus,Bus,134.27,1060,1,1,0
+20038,Berlin,London,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,213.44,1153,2,0,0
+20039,Istanbul,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,252.28,360,1,0,0
+20040,Izmir,Berlin,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,356.45,396,1,0,0
+20041,Izmir,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,256.98,424,2,0,0
+20042,Ankara,Amsterdam,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,361.85,154,3,0,0
+20043,Madrid,Munich,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,188.01,236,1,1,0
+20044,Berlin,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,453.98,210,1,1,0
+20045,Amsterdam,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,331.31,871,2,0,0
+20046,Rome,Paris,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,108.02,396,3,1,1
+20047,Munich,Ankara,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,294.25,973,3,0,0
+20048,Istanbul,Ankara,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,108.86,692,1,0,0
+20049,Munich,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,418.08,705,1,0,0
+20050,London,Berlin,Berlin HBF,Berlin HBF,SNCF Voyages,Train,52.07,507,2,1,0
+20051,Istanbul,Munich,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,241.03,358,1,0,0
+20052,Rome,Berlin,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,84.79,234,2,1,0
+20053,Rome,London,Rome Termini,Rome Termini,Renfe,Train,350.24,530,1,0,1
+20054,London,Istanbul,Paris Gare de Lyon,Rome Termini,Renfe,Train,110.96,245,1,1,0
+20055,London,Rome,London Heathrow,London Heathrow,British Airways,Air,287.95,591,2,0,0
+20056,Berlin,Madrid,Istanbul Airport,Madrid Barajas,Air France,Air,60.69,1123,1,1,0
+20057,Amsterdam,London,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,136.06,67,1,1,1
+20058,Munich,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,209.26,767,3,0,0
+20059,Munich,London,Paris Gare de Lyon,Rome Termini,Renfe,Train,145.38,842,1,1,0
+20060,Madrid,Munich,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,166.84,362,3,1,0
+20061,Munich,Istanbul,Rome Termini,Berlin HBF,SNCF Voyages,Train,119.33,143,1,1,1
+20062,Ankara,Madrid,Munich ZOB,Munich ZOB,Metro Turizm,Bus,188.5,571,1,1,0
+20063,Rome,Izmir,London Heathrow,Madrid Barajas,Turkish Airlines,Air,455.28,105,3,1,0
+20064,Munich,London,Munich ZOB,Munich ZOB,Metro Turizm,Bus,189.01,679,1,1,0
+20065,Amsterdam,Rome,Istanbul Airport,London Heathrow,Turkish Airlines,Air,362.72,492,2,0,0
+20066,Munich,London,Rome Termini,Berlin HBF,Trenitalia,Train,430.67,1030,1,0,0
+20067,Berlin,Ankara,Istanbul Airport,Madrid Barajas,Air France,Air,126.31,1062,1,1,0
+20068,Berlin,Izmir,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,106.34,762,1,1,1
+20069,Paris,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,371.78,527,3,0,0
+20070,Berlin,Paris,Izmir Otogar,Munich ZOB,FlixBus,Bus,479.03,680,1,0,0
+20071,Amsterdam,London,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,262.54,247,1,1,0
+20072,Amsterdam,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,248.0,1138,1,1,0
+20073,Izmir,Madrid,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,69.04,839,1,1,0
+20074,London,Izmir,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,202.42,297,2,1,0
+20075,Paris,London,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,275.45,572,1,0,0
+20076,Paris,Madrid,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,243.43,783,1,0,0
+20077,Ankara,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,259.43,571,2,0,1
+20078,Rome,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,372.52,63,3,1,1
+20079,Rome,Izmir,Rome Termini,Paris Gare de Lyon,Renfe,Train,327.8,1054,3,0,0
+20080,Izmir,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,38.03,1171,1,1,0
+20081,Munich,Istanbul,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,143.7,588,2,1,0
+20082,Izmir,London,London Heathrow,London Heathrow,Air France,Air,187.58,962,3,1,0
+20083,Paris,Madrid,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,490.13,839,2,0,0
+20084,Munich,Madrid,Munich ZOB,Munich ZOB,FlixBus,Bus,449.47,1166,1,0,0
+20085,Paris,Istanbul,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,236.11,414,2,0,0
+20086,Amsterdam,Munich,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,256.99,855,1,0,0
+20087,Ankara,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,492.8,131,1,1,0
+20088,Madrid,Amsterdam,Rome Termini,Paris Gare de Lyon,Renfe,Train,472.3,646,1,0,0
+20089,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,367.75,410,3,0,0
+20090,Berlin,London,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,302.16,969,3,0,0
+20091,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,470.82,489,2,0,0
+20092,Ankara,Rome,Istanbul Airport,London Heathrow,Turkish Airlines,Air,421.59,907,3,0,0
+20093,Paris,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,305.65,398,1,0,0
+20094,Munich,Ankara,Munich ZOB,Izmir Otogar,FlixBus,Bus,276.4,907,1,0,1
+20095,Paris,Izmir,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,78.12,597,3,0,0
+20096,Munich,Izmir,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,409.42,735,3,1,0
+20097,Rome,Munich,Istanbul Airport,Madrid Barajas,Air France,Air,423.92,394,2,0,0
+20098,Berlin,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,162.84,501,1,1,0
+20099,Ankara,Madrid,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,424.85,485,1,0,0
+20100,Rome,Berlin,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,205.22,339,2,0,0
+20101,Munich,Berlin,Munich ZOB,Munich ZOB,Kamil Koç,Bus,207.55,171,1,1,0
+20102,Izmir,Rome,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,125.44,815,1,1,0
+20103,Paris,Rome,London Heathrow,Madrid Barajas,British Airways,Air,128.36,107,3,1,0
+20104,Amsterdam,Munich,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,415.44,825,1,0,0
+20105,Rome,Istanbul,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,372.49,710,1,0,0
+20106,Paris,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,460.89,576,1,0,0
+20107,Izmir,Berlin,Madrid Barajas,Istanbul Airport,British Airways,Air,473.05,987,2,0,0
+20108,Munich,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,124.64,1109,1,1,0
+20109,Amsterdam,Madrid,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,272.52,1193,3,0,0
+20110,Berlin,Munich,Berlin HBF,Berlin HBF,Trenitalia,Train,471.37,733,1,0,0
+20111,Istanbul,London,Istanbul Airport,London Heathrow,Air France,Air,297.78,581,2,0,0
+20112,Izmir,Paris,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,210.64,397,1,0,0
+20113,Izmir,Amsterdam,London Heathrow,Istanbul Airport,Turkish Airlines,Air,128.18,264,1,0,0
+20114,Madrid,Izmir,Rome Termini,Berlin HBF,SNCF Voyages,Train,481.67,1101,1,1,0
+20115,Amsterdam,Izmir,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,125.52,452,1,1,0
+20116,Ankara,Izmir,Berlin HBF,Berlin HBF,SNCF Voyages,Train,481.2,1194,3,0,0
+20117,London,Rome,London Heathrow,Madrid Barajas,British Airways,Air,401.1,258,3,1,0
+20118,Munich,Amsterdam,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,391.64,676,1,1,0
+20119,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,476.0,1120,1,0,0
+20120,Munich,Paris,London Heathrow,Madrid Barajas,Air France,Air,341.76,75,1,1,0
+20121,Madrid,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,217.71,261,1,1,0
+20122,London,Madrid,Rome Termini,Berlin HBF,Renfe,Train,60.94,877,1,0,0
+20123,Munich,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,414.73,1069,1,0,0
+20124,Berlin,London,London Heathrow,London Heathrow,Turkish Airlines,Air,145.5,786,1,1,0
+20125,Istanbul,Rome,Istanbul Airport,Istanbul Airport,Air France,Air,482.66,423,2,0,0
+20126,Amsterdam,Izmir,Berlin HBF,Berlin HBF,Renfe,Train,363.81,217,1,0,0
+20127,London,Izmir,London Heathrow,Istanbul Airport,Turkish Airlines,Air,55.57,932,1,1,0
+20128,Madrid,Munich,Berlin HBF,Berlin HBF,Renfe,Train,241.83,875,2,0,1
+20129,Ankara,London,Berlin HBF,Rome Termini,Deutsche Bahn,Train,487.1,460,2,0,0
+20130,Madrid,Amsterdam,Berlin HBF,Paris Gare de Lyon,Renfe,Train,449.28,469,3,0,0
+20131,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,306.46,676,2,0,0
+20132,Istanbul,Paris,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,335.63,541,3,0,0
+20133,Rome,Izmir,Rome Termini,Paris Gare de Lyon,Renfe,Train,468.64,108,1,1,0
+20134,Paris,Madrid,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,110.49,953,1,1,0
+20135,London,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,156.5,562,1,1,1
+20136,Ankara,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,38.67,355,1,1,0
+20137,Rome,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,255.03,941,3,0,0
+20138,London,Berlin,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,225.06,404,1,0,0
+20139,Istanbul,Paris,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,368.04,464,3,0,0
+20140,Ankara,Paris,Madrid Barajas,Madrid Barajas,British Airways,Air,346.62,831,3,0,0
+20141,Madrid,Berlin,Rome Termini,Berlin HBF,Trenitalia,Train,323.19,79,1,1,0
+20142,Berlin,Ankara,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,306.64,453,1,0,0
+20143,Amsterdam,Izmir,Madrid Barajas,London Heathrow,Turkish Airlines,Air,236.35,1161,2,0,0
+20144,Paris,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,80.99,180,3,1,0
+20145,Madrid,Munich,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,415.5,545,1,0,0
+20146,Paris,London,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,335.77,621,1,0,0
+20147,London,Amsterdam,London Heathrow,London Heathrow,Turkish Airlines,Air,420.6,1165,3,0,0
+20148,Munich,Berlin,Munich ZOB,Munich ZOB,Kamil Koç,Bus,473.19,808,2,0,0
+20149,London,Berlin,Izmir Otogar,Izmir Otogar,FlixBus,Bus,366.06,1025,3,0,0
+20150,Ankara,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,332.63,795,3,0,0
+20151,Amsterdam,Istanbul,Berlin HBF,Berlin HBF,SNCF Voyages,Train,337.87,543,2,0,0
+20152,Madrid,London,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,90.17,749,1,1,0
+20153,Ankara,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,294.95,391,1,0,0
+20154,Izmir,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,274.0,216,2,1,0
+20155,Rome,London,London Heathrow,London Heathrow,Air France,Air,194.71,236,2,1,0
+20156,Amsterdam,Munich,Berlin HBF,Paris Gare de Lyon,Renfe,Train,112.31,294,1,1,0
+20157,Izmir,Berlin,Rome Termini,Berlin HBF,Trenitalia,Train,275.27,487,1,1,0
+20158,Rome,Madrid,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,183.36,1153,1,1,0
+20159,London,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,397.75,151,1,0,0
+20160,Paris,London,Madrid Barajas,London Heathrow,British Airways,Air,295.95,408,2,0,1
+20161,Munich,Paris,Madrid Barajas,Madrid Barajas,British Airways,Air,99.65,918,2,1,0
+20162,Amsterdam,Rome,London Heathrow,Madrid Barajas,Air France,Air,358.32,317,3,0,0
+20163,Amsterdam,Berlin,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,221.5,997,1,0,0
+20164,Munich,London,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,499.01,955,1,0,0
+20165,Berlin,Izmir,Madrid Barajas,London Heathrow,Air France,Air,186.58,613,1,1,0
+20166,Amsterdam,Madrid,London Heathrow,Madrid Barajas,Turkish Airlines,Air,85.21,618,1,1,0
+20167,Istanbul,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,202.12,1072,1,0,0
+20168,Ankara,Munich,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,248.38,540,1,0,0
+20169,Amsterdam,London,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,235.92,272,1,1,0
+20170,Istanbul,Izmir,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,294.85,732,2,0,0
+20171,Madrid,Amsterdam,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,110.27,848,1,1,0
+20172,Ankara,London,Rome Termini,Paris Gare de Lyon,Renfe,Train,262.3,474,1,0,0
+20173,Paris,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,157.19,1134,1,1,0
+20174,Izmir,Madrid,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,429.02,390,1,0,0
+20175,Izmir,Madrid,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,475.36,628,1,0,0
+20176,Munich,London,Madrid Barajas,London Heathrow,Air France,Air,334.48,888,2,0,0
+20177,Paris,Munich,London Heathrow,Madrid Barajas,Air France,Air,246.49,1055,2,0,0
+20178,Amsterdam,Rome,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,415.25,1152,1,0,0
+20179,Munich,Izmir,London Heathrow,Madrid Barajas,British Airways,Air,92.58,289,1,1,0
+20180,Amsterdam,London,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,467.75,152,1,1,0
+20181,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,79.52,244,3,1,0
+20182,Izmir,Munich,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,474.54,1189,1,0,0
+20183,Istanbul,Madrid,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,266.19,896,1,0,0
+20184,Istanbul,Berlin,Rome Termini,Berlin HBF,SNCF Voyages,Train,78.23,1110,1,1,0
+20185,Izmir,Berlin,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,77.71,328,1,1,0
+20186,Rome,Izmir,London Heathrow,Istanbul Airport,Turkish Airlines,Air,257.87,1113,3,0,0
+20187,Paris,Izmir,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,370.91,821,3,0,0
+20188,Amsterdam,Istanbul,Rome Termini,Berlin HBF,Deutsche Bahn,Train,51.16,1041,2,1,0
+20189,Istanbul,Ankara,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,283.11,665,2,1,0
+20190,Rome,Munich,Istanbul Airport,Istanbul Airport,British Airways,Air,67.06,969,1,1,1
+20191,Izmir,Ankara,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,104.5,931,1,1,0
+20192,London,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,224.84,368,3,0,0
+20193,London,Izmir,Rome Termini,Berlin HBF,SNCF Voyages,Train,314.22,305,1,0,0
+20194,Rome,London,Rome Termini,Rome Termini,Trenitalia,Train,115.26,662,1,0,0
+20195,Ankara,Madrid,Rome Termini,Rome Termini,Deutsche Bahn,Train,330.64,722,1,0,0
+20196,Madrid,London,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,453.32,405,1,0,0
+20197,Paris,Istanbul,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,139.81,805,3,1,0
+20198,Paris,Izmir,London Heathrow,Madrid Barajas,Turkish Airlines,Air,223.61,852,1,0,0
+20199,Berlin,Izmir,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,94.95,1146,1,1,0
+20200,Paris,Istanbul,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,432.39,1008,3,0,0
+20201,London,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,109.38,182,1,1,1
+20202,Istanbul,Izmir,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,85.17,249,2,1,1
+20203,Berlin,London,Berlin HBF,Paris Gare de Lyon,Renfe,Train,479.65,748,3,0,0
+20204,Madrid,Berlin,Madrid Barajas,London Heathrow,Air France,Air,400.16,755,3,0,0
+20205,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,335.99,83,2,1,0
+20206,London,Paris,London Heathrow,London Heathrow,British Airways,Air,146.13,320,3,1,0
+20207,Amsterdam,London,Madrid Barajas,London Heathrow,Air France,Air,412.2,809,1,0,0
+20208,Madrid,Munich,Madrid Barajas,Istanbul Airport,British Airways,Air,422.07,1009,1,0,0
+20209,Munich,Paris,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,122.32,1157,3,1,0
+20210,Madrid,Munich,Paris Gare de Lyon,Rome Termini,Renfe,Train,368.52,86,1,1,0
+20211,Ankara,Rome,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,37.7,1075,2,1,0
+20212,Berlin,Rome,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,459.52,265,1,1,0
+20213,Amsterdam,Berlin,Istanbul Airport,Madrid Barajas,Air France,Air,242.18,415,3,0,0
+20214,Madrid,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,30.13,715,2,1,0
+20215,Izmir,Berlin,Istanbul Airport,Madrid Barajas,British Airways,Air,428.31,710,2,0,0
+20216,Berlin,London,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,428.63,1018,1,0,0
+20217,Ankara,Rome,Madrid Barajas,Istanbul Airport,Air France,Air,137.02,637,2,1,0
+20218,Rome,Ankara,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,53.58,334,2,1,0
+20219,Rome,London,Munich ZOB,Munich ZOB,FlixBus,Bus,359.63,556,3,0,0
+20220,Madrid,Berlin,Madrid Barajas,Madrid Barajas,British Airways,Air,339.05,404,1,0,0
+20221,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,82.26,63,1,1,1
+20222,Berlin,Madrid,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,32.57,560,1,1,0
+20223,Amsterdam,Paris,London Heathrow,Istanbul Airport,British Airways,Air,66.56,462,1,1,0
+20224,London,Rome,Rome Termini,Rome Termini,Renfe,Train,109.31,685,1,1,0
+20225,Amsterdam,London,Madrid Barajas,London Heathrow,Turkish Airlines,Air,362.17,257,2,1,0
+20226,Madrid,Izmir,Rome Termini,Rome Termini,Deutsche Bahn,Train,237.51,816,1,0,0
+20227,London,Madrid,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,98.36,816,2,1,0
+20228,London,Ankara,London Heathrow,Madrid Barajas,Air France,Air,396.3,991,1,0,0
+20229,Berlin,Madrid,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,63.64,93,1,1,1
+20230,Istanbul,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,90.65,96,3,0,0
+20231,Amsterdam,London,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,463.64,293,1,1,0
+20232,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,175.27,283,1,1,0
+20233,Izmir,Rome,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,121.16,743,1,1,0
+20234,London,Madrid,Rome Termini,Berlin HBF,Deutsche Bahn,Train,251.76,535,1,0,0
+20235,Munich,London,Munich ZOB,Munich ZOB,FlixBus,Bus,467.2,220,3,1,0
+20236,Madrid,Munich,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,404.18,749,1,0,0
+20237,Paris,Madrid,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,94.48,395,1,1,0
+20238,Paris,Munich,Istanbul Airport,Madrid Barajas,Air France,Air,444.3,850,3,0,0
+20239,Munich,Madrid,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,92.53,1115,3,0,0
+20240,Paris,Ankara,Istanbul Airport,London Heathrow,British Airways,Air,387.75,891,2,0,0
+20241,Berlin,Munich,Berlin HBF,Berlin HBF,Renfe,Train,35.93,1040,1,1,0
+20242,Izmir,Berlin,Rome Termini,Berlin HBF,Renfe,Train,351.73,396,1,0,0
+20243,Paris,Ankara,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,217.46,548,3,0,0
+20244,Rome,Ankara,Rome Termini,Paris Gare de Lyon,Renfe,Train,119.56,946,1,1,0
+20245,Amsterdam,Berlin,Rome Termini,Berlin HBF,SNCF Voyages,Train,300.2,946,3,0,0
+20246,Berlin,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,442.58,925,1,0,0
+20247,Istanbul,Izmir,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,392.65,1092,2,0,0
+20248,Rome,Paris,Madrid Barajas,London Heathrow,Air France,Air,409.65,122,1,1,1
+20249,London,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,238.08,1088,2,0,0
+20250,Ankara,London,Madrid Barajas,London Heathrow,Air France,Air,59.33,978,1,1,0
+20251,Madrid,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,71.27,110,1,1,1
+20252,Istanbul,Rome,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,51.31,144,3,1,0
+20253,Amsterdam,Rome,Istanbul Airport,Madrid Barajas,Air France,Air,270.31,732,1,0,0
+20254,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,82.51,129,1,1,1
+20255,Paris,Rome,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,412.86,844,2,0,0
+20256,Ankara,Izmir,Istanbul Airport,Madrid Barajas,British Airways,Air,383.56,1064,1,0,0
+20257,Amsterdam,Berlin,Madrid Barajas,London Heathrow,British Airways,Air,377.19,489,2,0,0
+20258,Berlin,Paris,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,226.15,127,1,1,0
+20259,Berlin,Istanbul,London Heathrow,Istanbul Airport,Turkish Airlines,Air,425.2,233,3,1,0
+20260,Izmir,Rome,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,419.53,529,2,0,0
+20261,Izmir,Amsterdam,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,153.93,370,2,1,0
+20262,Ankara,Munich,Madrid Barajas,Istanbul Airport,Air France,Air,343.95,806,1,0,0
+20263,Rome,Amsterdam,Rome Termini,Rome Termini,SNCF Voyages,Train,320.33,400,2,1,0
+20264,Istanbul,Rome,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,414.97,803,1,1,0
+20265,London,Ankara,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,180.56,400,1,1,0
+20266,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,366.62,545,1,0,0
+20267,London,Izmir,Berlin HBF,Rome Termini,Deutsche Bahn,Train,93.13,723,1,1,0
+20268,Paris,Izmir,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,339.58,232,2,1,0
+20269,Berlin,Paris,Istanbul Airport,Madrid Barajas,British Airways,Air,244.23,1039,2,0,0
+20270,Madrid,Amsterdam,Berlin HBF,Rome Termini,Trenitalia,Train,485.49,66,1,1,1
+20271,Istanbul,London,Istanbul Airport,London Heathrow,British Airways,Air,324.55,1023,1,0,0
+20272,Rome,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,106.48,1076,1,1,0
+20273,Madrid,London,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,345.61,151,3,1,0
+20274,Madrid,Rome,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,169.3,344,1,0,0
+20275,Madrid,Izmir,Madrid Barajas,Madrid Barajas,Air France,Air,424.01,1008,1,0,0
+20276,Amsterdam,Istanbul,Rome Termini,Paris Gare de Lyon,Renfe,Train,252.79,215,1,0,0
+20277,Ankara,Amsterdam,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,360.79,756,1,0,0
+20278,London,Rome,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,382.31,267,1,1,0
+20279,Munich,Madrid,Munich ZOB,Munich ZOB,Metro Turizm,Bus,194.25,279,1,1,0
+20280,Rome,Munich,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,88.72,1187,1,1,0
+20281,Paris,Rome,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,474.89,451,3,0,0
+20282,Izmir,Istanbul,Rome Termini,Berlin HBF,SNCF Voyages,Train,307.18,408,1,0,0
+20283,Izmir,Rome,Istanbul Airport,Istanbul Airport,Air France,Air,170.71,386,3,1,0
+20284,Berlin,London,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,165.49,66,3,1,0
+20285,Munich,Istanbul,Paris Gare de Lyon,Rome Termini,Renfe,Train,39.0,146,1,1,1
+20286,Rome,Berlin,Rome Termini,Berlin HBF,Renfe,Train,60.67,945,2,0,0
+20287,Amsterdam,Madrid,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,63.57,1161,3,0,0
+20288,Istanbul,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,276.99,384,1,0,0
+20289,Amsterdam,Munich,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,54.34,1146,2,1,0
+20290,Paris,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,322.22,624,1,0,0
+20291,Paris,London,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,440.99,1154,1,0,0
+20292,Munich,Izmir,Munich ZOB,Izmir Otogar,FlixBus,Bus,355.66,1036,1,1,0
+20293,Ankara,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,85.61,694,3,1,0
+20294,Madrid,Berlin,Madrid Barajas,London Heathrow,Air France,Air,372.1,1121,1,0,0
+20295,Munich,Ankara,Istanbul Airport,Madrid Barajas,Air France,Air,250.18,604,1,0,0
+20296,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,447.68,988,1,0,0
+20297,Ankara,Munich,Munich ZOB,Munich ZOB,FlixBus,Bus,393.87,1039,2,0,0
+20298,Berlin,Madrid,Madrid Barajas,Madrid Barajas,Air France,Air,408.26,196,1,1,0
+20299,Berlin,London,Madrid Barajas,London Heathrow,Turkish Airlines,Air,195.76,175,1,1,0
+20300,Amsterdam,Berlin,Berlin HBF,Berlin HBF,Renfe,Train,83.33,408,1,1,0
+20301,Amsterdam,Izmir,Istanbul Airport,Istanbul Airport,Air France,Air,270.14,758,3,0,0
+20302,Rome,Munich,Munich ZOB,Munich ZOB,Kamil Koç,Bus,403.22,266,3,1,0
+20303,Ankara,Istanbul,Madrid Barajas,Istanbul Airport,British Airways,Air,400.32,1128,1,0,0
+20304,Rome,Paris,Istanbul Airport,Istanbul Airport,Air France,Air,323.3,873,1,0,0
+20305,Paris,Istanbul,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,408.59,872,1,0,0
+20306,London,Istanbul,Paris Gare de Lyon,Rome Termini,Renfe,Train,332.5,1195,1,0,0
+20307,Madrid,Munich,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,166.44,234,1,0,0
+20308,Istanbul,London,Berlin HBF,Rome Termini,SNCF Voyages,Train,487.1,546,3,0,0
+20309,Amsterdam,Paris,Istanbul Airport,Madrid Barajas,British Airways,Air,84.85,372,1,1,0
+20310,Amsterdam,Paris,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,499.88,651,3,0,0
+20311,Izmir,Paris,Izmir Otogar,Munich ZOB,FlixBus,Bus,110.93,696,1,1,0
+20312,Rome,London,Madrid Barajas,London Heathrow,British Airways,Air,134.22,1025,3,1,0
+20313,Amsterdam,Madrid,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,62.63,967,1,1,0
+20314,Ankara,Rome,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,320.79,727,2,0,0
+20315,Munich,Istanbul,Berlin HBF,Berlin HBF,SNCF Voyages,Train,499.45,368,1,0,0
+20316,Berlin,Rome,Berlin HBF,Rome Termini,Trenitalia,Train,196.78,818,1,1,0
+20317,Istanbul,Ankara,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,276.15,577,3,0,0
+20318,Izmir,Munich,Izmir Otogar,Munich ZOB,FlixBus,Bus,440.9,732,3,0,0
+20319,Izmir,Ankara,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,470.68,181,1,1,0
+20320,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,85.65,727,2,1,0
+20321,Izmir,London,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,482.43,893,1,0,0
+20322,Istanbul,Munich,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,31.46,1084,3,1,0
+20323,Berlin,Ankara,Berlin HBF,Rome Termini,Deutsche Bahn,Train,162.05,506,2,1,0
+20324,Berlin,Munich,Berlin HBF,Berlin HBF,SNCF Voyages,Train,44.4,314,1,1,0
+20325,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,156.49,891,2,1,0
+20326,London,Madrid,Berlin HBF,Rome Termini,Renfe,Train,305.18,480,1,0,0
+20327,Munich,Amsterdam,Berlin HBF,Rome Termini,Deutsche Bahn,Train,424.18,950,3,0,0
+20328,Amsterdam,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,46.36,551,1,1,0
+20329,Amsterdam,Izmir,Berlin HBF,Rome Termini,Deutsche Bahn,Train,347.32,894,1,1,0
+20330,Ankara,Rome,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,174.55,987,2,1,0
+20331,Ankara,Munich,Rome Termini,Berlin HBF,Renfe,Train,326.41,120,3,1,0
+20332,Istanbul,Madrid,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,276.03,567,1,0,0
+20333,London,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,356.83,1188,3,0,0
+20334,London,Amsterdam,Berlin HBF,Berlin HBF,SNCF Voyages,Train,459.51,191,2,0,1
+20335,London,Berlin,London Heathrow,Istanbul Airport,Air France,Air,455.02,1149,2,0,0
+20336,Amsterdam,Berlin,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,463.69,537,1,0,1
+20337,Izmir,Madrid,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,178.08,269,2,1,0
+20338,Paris,Berlin,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,94.14,1171,1,1,0
+20339,London,Madrid,Munich ZOB,Munich ZOB,Kamil Koç,Bus,242.61,1078,1,0,0
+20340,Amsterdam,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,175.78,1034,1,1,0
+20341,Munich,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,451.56,837,1,0,0
+20342,Madrid,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,43.8,1113,2,1,0
+20343,Munich,Amsterdam,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,105.78,227,1,1,1
+20344,Istanbul,Berlin,Istanbul Airport,London Heathrow,Air France,Air,433.58,970,3,0,0
+20345,Ankara,Izmir,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,210.02,1186,1,0,0
+20346,Paris,Berlin,Istanbul Airport,Istanbul Airport,British Airways,Air,311.15,1085,1,0,0
+20347,Izmir,Berlin,Berlin HBF,Berlin HBF,Renfe,Train,364.63,1028,1,0,0
+20348,Ankara,Munich,Madrid Barajas,Madrid Barajas,Air France,Air,317.9,449,1,0,0
+20349,London,Paris,Munich ZOB,Munich ZOB,Kamil Koç,Bus,363.71,944,3,0,0
+20350,Berlin,Madrid,Berlin HBF,Rome Termini,Deutsche Bahn,Train,301.31,1037,3,1,0
+20351,Berlin,Madrid,London Heathrow,Madrid Barajas,Turkish Airlines,Air,491.84,565,2,0,0
+20352,Rome,Munich,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,418.66,144,2,1,0
+20353,London,Izmir,London Heathrow,Madrid Barajas,British Airways,Air,169.36,398,1,1,0
+20354,Izmir,Rome,London Heathrow,London Heathrow,Turkish Airlines,Air,493.34,200,1,0,1
+20355,Berlin,Ankara,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,241.42,98,3,1,0
+20356,Berlin,Madrid,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,227.48,626,1,0,0
+20357,Rome,Berlin,London Heathrow,Istanbul Airport,British Airways,Air,48.6,376,1,1,0
+20358,London,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,33.98,465,2,1,0
+20359,Amsterdam,Ankara,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,249.78,1016,2,0,0
+20360,Paris,Berlin,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,271.8,356,1,0,0
+20361,Rome,Izmir,Madrid Barajas,Madrid Barajas,British Airways,Air,149.94,439,1,1,0
+20362,Ankara,Rome,London Heathrow,London Heathrow,Turkish Airlines,Air,66.76,527,1,1,0
+20363,Izmir,Rome,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,63.2,1073,1,0,0
+20364,Istanbul,Berlin,Rome Termini,Berlin HBF,Trenitalia,Train,57.3,220,3,0,0
+20365,Amsterdam,London,Rome Termini,Berlin HBF,Trenitalia,Train,205.98,695,1,0,0
+20366,Paris,Amsterdam,Madrid Barajas,Madrid Barajas,British Airways,Air,473.54,879,1,0,0
+20367,Rome,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,439.17,982,1,0,0
+20368,Amsterdam,Ankara,Istanbul Airport,London Heathrow,British Airways,Air,38.07,392,3,1,0
+20369,Izmir,Paris,Izmir Otogar,Izmir Otogar,FlixBus,Bus,242.17,688,1,0,0
+20370,Munich,Madrid,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,381.28,1080,3,0,0
+20371,London,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,362.57,60,1,1,0
+20372,Munich,Izmir,Berlin HBF,Berlin HBF,Renfe,Train,499.38,201,1,1,0
+20373,Amsterdam,Izmir,Berlin HBF,Berlin HBF,Trenitalia,Train,131.24,950,2,1,0
+20374,Amsterdam,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,FlixBus,Bus,135.96,82,1,1,1
+20375,Ankara,Rome,Rome Termini,Rome Termini,Renfe,Train,163.85,551,1,1,0
+20376,Munich,Berlin,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,260.28,69,3,1,0
+20377,London,Berlin,Berlin HBF,Berlin HBF,Renfe,Train,339.78,1099,3,0,0
+20378,Paris,Rome,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,374.39,610,1,0,0
+20379,Ankara,Paris,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,82.35,1110,1,1,0
+20380,London,Amsterdam,Rome Termini,Berlin HBF,SNCF Voyages,Train,34.82,881,1,1,0
+20381,Istanbul,Izmir,Berlin HBF,Rome Termini,Trenitalia,Train,70.52,659,1,1,0
+20382,Amsterdam,Ankara,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,192.79,902,1,1,0
+20383,Istanbul,Berlin,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,133.06,1049,2,1,0
+20384,Ankara,Munich,Rome Termini,Berlin HBF,Deutsche Bahn,Train,440.07,661,1,0,0
+20385,Munich,Istanbul,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,206.77,715,1,0,0
+20386,Paris,Izmir,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,183.06,527,1,1,0
+20387,Amsterdam,London,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,125.88,469,2,1,0
+20388,Madrid,Paris,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,192.45,346,1,1,0
+20389,Madrid,London,Madrid Barajas,London Heathrow,Turkish Airlines,Air,364.84,302,1,0,0
+20390,Madrid,Berlin,Rome Termini,Berlin HBF,Deutsche Bahn,Train,204.63,859,1,0,0
+20391,London,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,487.4,393,3,1,0
+20392,Berlin,Munich,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,134.31,597,3,1,0
+20393,Ankara,Istanbul,Madrid Barajas,Istanbul Airport,British Airways,Air,311.27,713,3,0,0
+20394,London,Munich,Berlin HBF,Berlin HBF,Renfe,Train,56.4,872,1,1,0
+20395,Rome,Ankara,Rome Termini,Rome Termini,Trenitalia,Train,460.27,1089,2,0,0
+20396,Madrid,Munich,Izmir Otogar,Munich ZOB,FlixBus,Bus,189.25,982,3,1,0
+20397,Munich,Ankara,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,215.44,1021,1,1,0
+20398,Rome,Paris,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,68.04,203,1,1,1
+20399,London,Istanbul,Rome Termini,Paris Gare de Lyon,Renfe,Train,85.68,1081,1,1,0
+20400,Istanbul,Izmir,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,277.3,855,2,0,1
+20401,Madrid,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,198.81,571,1,1,0
+20402,Berlin,Munich,London Heathrow,London Heathrow,British Airways,Air,73.8,744,1,1,0
+20403,Munich,Izmir,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,275.48,377,3,0,0
+20404,Ankara,Paris,Istanbul Airport,Madrid Barajas,Air France,Air,79.39,972,1,1,0
+20405,Paris,Izmir,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,334.9,952,3,1,0
+20406,Ankara,Rome,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,433.51,779,1,0,0
+20407,Izmir,Ankara,Berlin HBF,Berlin HBF,Trenitalia,Train,335.39,266,3,1,0
+20408,Paris,London,Madrid Barajas,London Heathrow,British Airways,Air,458.76,95,2,1,0
+20409,Munich,London,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,120.01,242,2,1,0
+20410,Paris,London,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,315.31,1061,1,0,0
+20411,Amsterdam,Rome,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,224.52,228,3,1,0
+20412,Madrid,Istanbul,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,310.42,458,1,1,0
+20413,Paris,Munich,Munich ZOB,Munich ZOB,Metro Turizm,Bus,364.42,1021,2,0,0
+20414,Izmir,Rome,London Heathrow,London Heathrow,British Airways,Air,51.77,622,2,1,0
+20415,Amsterdam,Munich,Rome Termini,Berlin HBF,Deutsche Bahn,Train,374.14,115,3,1,0
+20416,Istanbul,Ankara,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,158.21,892,1,1,0
+20417,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,198.2,258,3,1,0
+20418,Munich,Istanbul,London Heathrow,Istanbul Airport,Turkish Airlines,Air,278.32,1060,1,0,0
+20419,Paris,Munich,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,70.75,702,1,1,0
+20420,Paris,Istanbul,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,390.49,845,1,0,0
+20421,Berlin,London,Istanbul Airport,London Heathrow,British Airways,Air,384.22,145,1,1,0
+20422,Ankara,Rome,Madrid Barajas,London Heathrow,Air France,Air,335.44,135,1,1,0
+20423,Munich,Amsterdam,Rome Termini,Berlin HBF,Renfe,Train,426.35,675,2,0,0
+20424,Izmir,London,Izmir Otogar,Munich ZOB,FlixBus,Bus,195.56,1200,1,1,0
+20425,Amsterdam,Ankara,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,423.02,868,2,0,0
+20426,Izmir,Ankara,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,477.53,1115,1,0,1
+20427,Amsterdam,Rome,Istanbul Airport,Istanbul Airport,Air France,Air,258.78,1066,1,0,0
+20428,Istanbul,Berlin,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,329.9,367,1,0,0
+20429,Madrid,Berlin,Madrid Barajas,Istanbul Airport,British Airways,Air,107.59,173,2,1,0
+20430,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,193.16,755,3,1,0
+20431,Istanbul,Berlin,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,491.78,529,2,0,0
+20432,Madrid,Izmir,Rome Termini,Rome Termini,Trenitalia,Train,73.05,665,1,1,0
+20433,Istanbul,Amsterdam,Rome Termini,Berlin HBF,Renfe,Train,305.1,195,3,1,0
+20434,London,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,229.68,923,1,0,0
+20435,Paris,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,400.91,319,1,0,1
+20436,Istanbul,Paris,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,114.47,315,2,0,0
+20437,Amsterdam,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,36.67,477,1,1,0
+20438,Amsterdam,Berlin,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,439.68,207,2,1,0
+20439,Munich,Berlin,Munich ZOB,Munich ZOB,Kamil Koç,Bus,294.67,373,1,0,0
+20440,Rome,Berlin,London Heathrow,London Heathrow,Turkish Airlines,Air,239.73,345,3,0,0
+20441,Izmir,Paris,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,414.56,460,3,0,0
+20442,Munich,Madrid,Berlin HBF,Rome Termini,Trenitalia,Train,185.29,1115,1,1,0
+20443,Ankara,Berlin,Berlin HBF,Berlin HBF,SNCF Voyages,Train,471.79,381,1,0,0
+20444,Berlin,Paris,London Heathrow,London Heathrow,Turkish Airlines,Air,158.84,421,1,1,0
+20445,Madrid,Istanbul,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,324.16,236,1,1,0
+20446,Paris,Izmir,Istanbul Airport,Istanbul Airport,British Airways,Air,205.99,61,2,0,0
+20447,London,Istanbul,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,287.75,719,1,0,0
+20448,London,Munich,London Heathrow,Madrid Barajas,British Airways,Air,228.15,415,1,0,0
+20449,Paris,Ankara,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,437.88,256,1,1,0
+20450,Amsterdam,London,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,446.95,989,1,0,0
+20451,Izmir,Madrid,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,420.37,1128,2,0,0
+20452,Paris,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,205.13,394,1,0,0
+20453,Rome,Izmir,Rome Termini,Berlin HBF,Deutsche Bahn,Train,65.18,106,2,1,0
+20454,Izmir,Madrid,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,309.58,719,1,0,0
+20455,London,Amsterdam,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,385.84,237,1,1,0
+20456,Rome,Madrid,Madrid Barajas,Madrid Barajas,British Airways,Air,196.87,303,1,1,0
+20457,Rome,Istanbul,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,390.43,526,1,0,0
+20458,London,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,389.49,247,1,1,0
+20459,Izmir,Amsterdam,London Heathrow,London Heathrow,British Airways,Air,370.83,90,1,1,0
+20460,London,Amsterdam,London Heathrow,Istanbul Airport,Air France,Air,57.26,270,1,1,0
+20461,Berlin,London,London Heathrow,London Heathrow,Turkish Airlines,Air,369.35,120,2,1,1
+20462,Berlin,Izmir,Berlin HBF,Berlin HBF,SNCF Voyages,Train,177.33,987,3,1,1
+20463,Berlin,Ankara,Madrid Barajas,Istanbul Airport,Air France,Air,215.62,1107,3,0,0
+20464,Munich,Berlin,Berlin HBF,Berlin HBF,Renfe,Train,477.01,260,1,0,1
+20465,Munich,Izmir,Munich ZOB,Izmir Otogar,FlixBus,Bus,189.53,296,1,1,0
+20466,Amsterdam,Istanbul,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,243.51,127,1,1,0
+20467,Amsterdam,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,196.55,1173,1,1,0
+20468,Izmir,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,382.3,531,3,0,0
+20469,Madrid,London,Madrid Barajas,London Heathrow,British Airways,Air,332.05,1134,1,0,0
+20470,Ankara,Munich,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,321.43,69,1,1,0
+20471,Amsterdam,Munich,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,364.42,1022,1,0,0
+20472,Ankara,Izmir,London Heathrow,Madrid Barajas,Air France,Air,163.2,916,2,1,0
+20473,Rome,Berlin,Rome Termini,Berlin HBF,Trenitalia,Train,483.14,652,1,0,0
+20474,Istanbul,Ankara,Berlin HBF,Rome Termini,Deutsche Bahn,Train,246.34,282,1,1,0
+20475,Munich,Izmir,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,50.64,190,1,1,1
+20476,Paris,Rome,Madrid Barajas,London Heathrow,Turkish Airlines,Air,147.83,717,3,1,0
+20477,Rome,Amsterdam,Rome Termini,Rome Termini,Trenitalia,Train,487.32,330,2,0,0
+20478,Ankara,Istanbul,Rome Termini,Rome Termini,Renfe,Train,198.18,1059,2,1,0
+20479,Ankara,Izmir,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,160.74,605,1,1,0
+20480,Izmir,Rome,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,224.28,296,1,1,0
+20481,Madrid,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,95.33,872,1,1,0
+20482,Berlin,Rome,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,370.63,1048,1,0,0
+20483,Paris,Ankara,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,372.79,382,1,1,0
+20484,Rome,Izmir,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,436.04,1045,1,0,0
+20485,Paris,Istanbul,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,164.93,850,1,1,0
+20486,Rome,Paris,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,498.75,821,1,0,1
+20487,Paris,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,479.44,287,2,1,0
+20488,Madrid,Izmir,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,496.17,708,1,0,0
+20489,Munich,London,Berlin HBF,Rome Termini,Trenitalia,Train,415.77,193,2,1,0
+20490,Madrid,Istanbul,Rome Termini,Berlin HBF,SNCF Voyages,Train,134.06,494,1,1,0
+20491,Paris,Ankara,London Heathrow,Istanbul Airport,British Airways,Air,490.91,840,3,0,0
+20492,Ankara,Munich,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,442.37,1141,1,0,0
+20493,Istanbul,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,206.09,919,1,1,0
+20494,Amsterdam,Ankara,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,82.24,954,1,1,0
+20495,Ankara,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,306.39,563,3,0,0
+20496,Ankara,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,233.12,1068,2,1,0
+20497,Izmir,Ankara,Berlin HBF,Rome Termini,Trenitalia,Train,459.69,1009,2,0,1
+20498,Istanbul,Paris,Rome Termini,Paris Gare de Lyon,Renfe,Train,257.03,172,1,0,0
+20499,Istanbul,Amsterdam,Rome Termini,Rome Termini,Trenitalia,Train,141.44,468,1,1,0
+20500,Izmir,Ankara,Berlin HBF,Berlin HBF,SNCF Voyages,Train,85.72,906,1,1,0
+20501,Berlin,Rome,Istanbul Airport,Istanbul Airport,British Airways,Air,364.36,158,2,1,0
+20502,Istanbul,Izmir,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,285.46,865,1,0,0
+20503,Ankara,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,34.72,1022,2,0,0
+20504,Madrid,Berlin,Rome Termini,Berlin HBF,Renfe,Train,168.18,1046,3,1,0
+20505,Madrid,Amsterdam,Rome Termini,Berlin HBF,Trenitalia,Train,149.27,95,1,1,1
+20506,Madrid,Rome,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,35.83,328,3,1,0
+20507,London,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,298.98,1032,1,0,0
+20508,Rome,Berlin,London Heathrow,Madrid Barajas,Turkish Airlines,Air,208.37,1089,3,0,0
+20509,Istanbul,Izmir,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,335.12,629,1,0,0
+20510,London,Izmir,London Heathrow,Madrid Barajas,Air France,Air,479.03,516,3,0,0
+20511,Istanbul,London,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,195.34,937,1,1,0
+20512,Rome,Ankara,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,336.53,634,3,0,0
+20513,Amsterdam,Munich,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,330.06,357,2,0,0
+20514,London,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,290.34,720,1,0,0
+20515,Ankara,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,450.84,490,1,0,0
+20516,Rome,Berlin,Rome Termini,Berlin HBF,Renfe,Train,426.54,335,1,0,0
+20517,Izmir,Istanbul,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,256.4,851,1,0,0
+20518,Izmir,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,301.61,1063,1,0,0
+20519,Istanbul,Madrid,Istanbul Airport,Madrid Barajas,British Airways,Air,249.6,176,1,0,0
+20520,Paris,Rome,Madrid Barajas,Istanbul Airport,British Airways,Air,256.36,1041,2,0,1
+20521,Amsterdam,Madrid,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,447.8,418,3,1,0
+20522,Amsterdam,Izmir,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,88.15,1178,2,0,0
+20523,Izmir,London,Izmir Otogar,Munich ZOB,FlixBus,Bus,492.23,938,3,0,0
+20524,Istanbul,Izmir,Istanbul Airport,Istanbul Airport,Air France,Air,230.8,493,1,0,0
+20525,Paris,Berlin,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,127.31,705,1,1,0
+20526,Paris,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,218.35,405,1,0,1
+20527,London,Paris,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,245.99,452,3,0,0
+20528,Munich,London,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,483.09,845,3,0,0
+20529,Rome,Madrid,Rome Termini,Rome Termini,Deutsche Bahn,Train,354.57,988,2,0,0
+20530,Munich,London,Madrid Barajas,London Heathrow,British Airways,Air,177.41,830,1,0,0
+20531,Ankara,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,34.56,1183,1,1,0
+20532,Madrid,Munich,Madrid Barajas,Madrid Barajas,Air France,Air,92.24,741,1,1,0
+20533,Munich,Paris,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,333.57,1062,3,0,0
+20534,Berlin,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,56.59,396,1,1,0
+20535,Ankara,Amsterdam,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,363.6,747,1,0,0
+20536,Paris,Istanbul,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,323.51,96,1,1,0
+20537,Berlin,Munich,Berlin HBF,Rome Termini,Deutsche Bahn,Train,377.0,1157,1,0,0
+20538,London,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,427.41,77,1,1,0
+20539,Izmir,Paris,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,421.48,942,2,0,0
+20540,Rome,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,360.79,689,1,0,0
+20541,Madrid,Berlin,Rome Termini,Berlin HBF,SNCF Voyages,Train,54.18,850,1,1,0
+20542,Amsterdam,Madrid,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,368.41,892,2,0,0
+20543,Madrid,Istanbul,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,394.13,228,2,1,0
+20544,Rome,Berlin,London Heathrow,Istanbul Airport,Turkish Airlines,Air,268.28,1088,3,0,0
+20545,Ankara,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,58.61,847,3,1,0
+20546,Ankara,Rome,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,151.7,866,2,1,0
+20547,Paris,Munich,Istanbul Airport,London Heathrow,British Airways,Air,258.64,780,1,0,0
+20548,Izmir,Istanbul,Berlin HBF,Rome Termini,Renfe,Train,425.58,814,1,0,0
+20549,Istanbul,London,Istanbul Airport,London Heathrow,British Airways,Air,343.08,909,1,0,0
+20550,London,Amsterdam,Berlin HBF,Rome Termini,Renfe,Train,485.82,436,1,0,0
+20551,London,Berlin,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,116.54,388,1,1,0
+20552,Ankara,Istanbul,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,475.84,150,2,1,0
+20553,Ankara,Munich,Berlin HBF,Rome Termini,Deutsche Bahn,Train,118.64,994,1,1,0
+20554,Madrid,Munich,Madrid Barajas,Istanbul Airport,British Airways,Air,201.78,266,1,1,0
+20555,Rome,Ankara,Istanbul Airport,Madrid Barajas,Air France,Air,222.07,1163,2,0,0
+20556,Izmir,Istanbul,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,373.63,816,2,0,1
+20557,Amsterdam,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,342.54,944,1,0,0
+20558,Istanbul,Amsterdam,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,94.92,475,3,0,0
+20559,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,461.31,452,1,0,0
+20560,Rome,Munich,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,294.73,212,3,1,1
+20561,Berlin,Munich,Munich ZOB,Munich ZOB,Kamil Koç,Bus,464.14,503,3,0,0
+20562,London,Madrid,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,303.96,638,2,0,0
+20563,Berlin,Munich,Berlin HBF,Berlin HBF,Renfe,Train,376.92,637,1,0,0
+20564,London,Ankara,London Heathrow,London Heathrow,Turkish Airlines,Air,266.05,995,1,1,0
+20565,Munich,Paris,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,128.13,963,3,1,0
+20566,Amsterdam,Izmir,Istanbul Airport,London Heathrow,British Airways,Air,289.81,1000,3,0,0
+20567,Amsterdam,Izmir,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,86.66,419,2,0,0
+20568,London,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,215.74,700,1,0,0
+20569,London,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,146.14,155,1,1,1
+20570,Ankara,Istanbul,London Heathrow,Istanbul Airport,British Airways,Air,216.91,759,1,0,0
+20571,Berlin,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,124.71,1192,1,1,0
+20572,Madrid,Rome,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,429.48,900,1,0,0
+20573,Amsterdam,Munich,Rome Termini,Berlin HBF,Trenitalia,Train,211.16,764,2,0,0
+20574,London,Paris,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,170.02,607,1,1,0
+20575,Berlin,London,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,38.97,363,1,1,0
+20576,London,Berlin,London Heathrow,Madrid Barajas,Turkish Airlines,Air,210.85,258,2,1,0
+20577,Ankara,Izmir,Madrid Barajas,Madrid Barajas,British Airways,Air,482.31,193,2,1,0
+20578,Amsterdam,London,London Heathrow,London Heathrow,Turkish Airlines,Air,300.12,797,2,0,0
+20579,Paris,Ankara,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,228.05,617,2,0,0
+20580,Rome,Ankara,Istanbul Airport,Istanbul Airport,Air France,Air,145.36,873,2,1,0
+20581,Madrid,Munich,Madrid Barajas,Istanbul Airport,British Airways,Air,35.4,1156,2,1,0
+20582,London,Rome,London Heathrow,London Heathrow,Turkish Airlines,Air,293.23,274,1,1,0
+20583,Istanbul,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,48.76,457,2,1,0
+20584,Izmir,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,284.9,1111,1,0,0
+20585,Amsterdam,Rome,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,308.88,203,1,1,0
+20586,Amsterdam,Berlin,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,448.45,600,2,0,0
+20587,London,Amsterdam,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,425.15,1100,1,0,0
+20588,Amsterdam,Munich,Berlin HBF,Berlin HBF,Renfe,Train,315.56,988,1,1,1
+20589,Paris,Madrid,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,323.24,1053,1,0,0
+20590,Rome,Amsterdam,Istanbul Airport,Madrid Barajas,British Airways,Air,467.69,860,1,0,0
+20591,Rome,Berlin,Istanbul Airport,Madrid Barajas,British Airways,Air,222.65,380,2,0,0
+20592,Madrid,Amsterdam,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,389.96,526,3,0,0
+20593,Amsterdam,Munich,London Heathrow,London Heathrow,British Airways,Air,73.26,102,1,1,1
+20594,Amsterdam,Ankara,Madrid Barajas,London Heathrow,Turkish Airlines,Air,49.09,230,2,0,0
+20595,Amsterdam,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,312.6,924,3,1,0
+20596,Ankara,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,137.75,1138,2,1,0
+20597,Paris,Izmir,Paris Gare de Lyon,Rome Termini,Renfe,Train,151.16,374,1,1,0
+20598,Amsterdam,Paris,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,455.8,430,2,0,0
+20599,Ankara,Istanbul,Rome Termini,Rome Termini,SNCF Voyages,Train,94.45,1163,2,1,0
+20600,Izmir,Rome,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,469.1,277,1,1,0
+20601,Ankara,Berlin,Rome Termini,Berlin HBF,Trenitalia,Train,337.23,311,2,0,0
+20602,Amsterdam,Ankara,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,82.64,825,2,1,0
+20603,Munich,Izmir,Rome Termini,Berlin HBF,Trenitalia,Train,373.8,378,2,0,0
+20604,Paris,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,86.49,170,1,1,1
+20605,Amsterdam,Izmir,London Heathrow,Madrid Barajas,Turkish Airlines,Air,365.7,648,3,0,0
+20606,Izmir,Istanbul,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,44.53,1121,1,1,0
+20607,Paris,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,341.15,817,1,0,0
+20608,Istanbul,Paris,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,456.67,1104,1,1,0
+20609,Istanbul,Madrid,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,99.16,1182,1,0,0
+20610,Ankara,Amsterdam,Rome Termini,Paris Gare de Lyon,Renfe,Train,297.25,811,3,0,1
+20611,Munich,Madrid,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,432.43,971,1,0,0
+20612,Izmir,Madrid,Berlin HBF,Rome Termini,Trenitalia,Train,357.28,995,1,0,0
+20613,Izmir,Munich,London Heathrow,London Heathrow,Turkish Airlines,Air,393.16,589,1,0,0
+20614,Ankara,Istanbul,Berlin HBF,Rome Termini,Trenitalia,Train,73.4,766,1,1,0
+20615,Berlin,Madrid,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,72.8,1078,3,1,0
+20616,Rome,Madrid,Istanbul Airport,Madrid Barajas,Air France,Air,420.9,707,3,0,0
+20617,Istanbul,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,473.8,553,2,0,0
+20618,Ankara,Paris,London Heathrow,Madrid Barajas,Air France,Air,354.49,441,1,0,0
+20619,Izmir,Paris,Istanbul Airport,London Heathrow,British Airways,Air,83.42,1102,1,1,0
+20620,Berlin,Paris,London Heathrow,London Heathrow,Air France,Air,197.25,591,1,1,0
+20621,Munich,Izmir,London Heathrow,Madrid Barajas,Air France,Air,198.17,992,1,0,0
+20622,Izmir,Amsterdam,Berlin HBF,Berlin HBF,Renfe,Train,418.53,1099,1,0,0
+20623,Istanbul,Ankara,Istanbul Airport,London Heathrow,Turkish Airlines,Air,498.66,770,1,0,0
+20624,Paris,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,399.9,325,1,0,0
+20625,Berlin,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,86.51,1181,1,1,0
+20626,Amsterdam,London,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,438.66,683,3,0,0
+20627,Munich,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,493.46,92,1,1,0
+20628,Amsterdam,Paris,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,282.29,805,1,0,0
+20629,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,471.33,977,3,0,0
+20630,Madrid,Rome,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,290.36,173,2,1,0
+20631,London,Istanbul,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,167.54,613,2,1,0
+20632,Izmir,Berlin,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,74.9,296,1,1,0
+20633,Izmir,London,Rome Termini,Berlin HBF,Trenitalia,Train,397.93,95,2,1,0
+20634,Rome,Madrid,Madrid Barajas,Madrid Barajas,British Airways,Air,425.28,873,1,0,0
+20635,Madrid,Rome,Rome Termini,Rome Termini,SNCF Voyages,Train,496.82,591,3,0,0
+20636,Munich,Istanbul,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,196.03,1153,1,1,0
+20637,Ankara,Amsterdam,Berlin HBF,Rome Termini,Deutsche Bahn,Train,124.22,987,1,1,0
+20638,Paris,London,London Heathrow,London Heathrow,Turkish Airlines,Air,273.99,663,1,0,0
+20639,Amsterdam,Rome,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,68.36,967,2,1,0
+20640,London,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,70.35,173,1,1,1
+20641,Izmir,London,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,355.0,392,3,0,0
+20642,Ankara,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,239.86,968,2,0,0
+20643,London,Ankara,London Heathrow,Istanbul Airport,British Airways,Air,383.18,335,3,0,0
+20644,London,Madrid,Berlin HBF,Paris Gare de Lyon,Renfe,Train,143.01,980,1,0,0
+20645,Izmir,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,456.98,1078,1,0,0
+20646,London,Amsterdam,London Heathrow,Madrid Barajas,Turkish Airlines,Air,98.69,373,1,1,0
+20647,Munich,Ankara,Berlin HBF,Paris Gare de Lyon,Renfe,Train,184.14,990,1,1,0
+20648,Berlin,Munich,Berlin HBF,Berlin HBF,SNCF Voyages,Train,451.55,768,1,0,0
+20649,Ankara,Rome,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,304.8,722,1,0,0
+20650,London,Paris,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,44.39,609,1,1,0
+20651,Paris,London,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,197.16,214,1,1,0
+20652,Paris,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,410.33,978,3,0,0
+20653,London,Izmir,Rome Termini,Rome Termini,Deutsche Bahn,Train,293.41,1089,2,0,0
+20654,Istanbul,Rome,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,325.48,886,3,0,0
+20655,Izmir,Berlin,Madrid Barajas,London Heathrow,Air France,Air,306.06,951,1,0,0
+20656,London,Istanbul,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,342.41,914,1,0,0
+20657,Rome,London,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,310.47,1010,3,0,0
+20658,Ankara,Rome,Berlin HBF,Rome Termini,Trenitalia,Train,377.84,496,1,0,0
+20659,Amsterdam,Berlin,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,492.18,980,1,0,1
+20660,Madrid,Amsterdam,Madrid Barajas,London Heathrow,Turkish Airlines,Air,146.58,876,3,1,0
+20661,Munich,Berlin,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,370.13,975,1,0,0
+20662,Istanbul,Amsterdam,Istanbul Airport,Istanbul Airport,British Airways,Air,296.08,100,2,1,0
+20663,Istanbul,Izmir,Istanbul Airport,Istanbul Airport,British Airways,Air,229.2,916,1,0,0
+20664,Amsterdam,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,112.48,67,2,1,0
+20665,Amsterdam,Paris,London Heathrow,Istanbul Airport,Air France,Air,493.97,720,3,1,0
+20666,Berlin,Paris,Istanbul Airport,London Heathrow,Air France,Air,179.54,722,1,1,0
+20667,Ankara,Munich,Istanbul Airport,Istanbul Airport,Air France,Air,364.27,704,3,0,0
+20668,Munich,Amsterdam,London Heathrow,London Heathrow,Turkish Airlines,Air,302.38,425,2,0,0
+20669,Izmir,Paris,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,78.52,683,3,1,0
+20670,Madrid,Berlin,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,142.61,496,2,1,0
+20671,Madrid,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,301.99,631,3,0,0
+20672,Rome,Izmir,Madrid Barajas,London Heathrow,British Airways,Air,198.23,957,1,1,0
+20673,Munich,Rome,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,475.33,1155,3,0,0
+20674,Madrid,Istanbul,Berlin HBF,Berlin HBF,Trenitalia,Train,347.45,541,2,0,0
+20675,Ankara,Izmir,Istanbul Airport,Madrid Barajas,Air France,Air,185.24,847,3,1,1
+20676,London,Rome,London Heathrow,London Heathrow,British Airways,Air,224.23,953,1,0,0
+20677,Izmir,Ankara,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,354.29,1039,3,1,0
+20678,Munich,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,177.29,643,1,1,0
+20679,Istanbul,Madrid,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,426.43,717,1,0,0
+20680,Amsterdam,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,192.59,1056,1,1,0
+20681,Munich,Paris,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,442.75,712,2,0,0
+20682,Madrid,Izmir,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,290.81,441,1,0,0
+20683,London,Rome,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,167.16,365,1,1,0
+20684,Munich,Amsterdam,Rome Termini,Rome Termini,Deutsche Bahn,Train,111.88,588,2,1,0
+20685,Amsterdam,Madrid,Rome Termini,Rome Termini,SNCF Voyages,Train,457.4,1060,3,0,0
+20686,Ankara,Amsterdam,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,44.14,522,1,1,0
+20687,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,British Airways,Air,173.96,1193,1,1,0
+20688,Istanbul,Paris,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,456.15,861,1,0,0
+20689,Berlin,London,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,94.45,440,2,1,0
+20690,Rome,Ankara,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,50.99,325,3,1,0
+20691,Berlin,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,185.14,487,2,0,0
+20692,Amsterdam,Berlin,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,314.8,528,1,0,0
+20693,Rome,London,Rome Termini,Rome Termini,Renfe,Train,419.0,528,3,1,0
+20694,Madrid,Ankara,Madrid Barajas,London Heathrow,British Airways,Air,378.99,360,1,0,1
+20695,Berlin,Munich,Istanbul Airport,London Heathrow,Turkish Airlines,Air,368.6,183,2,0,0
+20696,Rome,Istanbul,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,475.92,783,1,0,0
+20697,London,Amsterdam,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,365.03,1126,1,0,0
+20698,Paris,Istanbul,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,415.17,691,1,0,0
+20699,Munich,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,450.24,952,1,1,0
+20700,Istanbul,Berlin,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,310.83,1174,1,0,0
+20701,Amsterdam,Munich,London Heathrow,Madrid Barajas,Air France,Air,68.07,276,3,1,0
+20702,London,Izmir,Izmir Otogar,Izmir Otogar,FlixBus,Bus,66.34,693,1,1,0
+20703,Paris,London,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,395.33,1106,1,0,0
+20704,Paris,Madrid,Madrid Barajas,Madrid Barajas,Air France,Air,312.95,141,1,1,0
+20705,Paris,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,317.87,310,1,0,0
+20706,Munich,London,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,187.88,504,2,1,0
+20707,Munich,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,350.68,163,3,1,0
+20708,Amsterdam,Istanbul,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,40.41,552,2,1,0
+20709,Izmir,Amsterdam,Istanbul Airport,London Heathrow,Air France,Air,418.27,394,1,1,0
+20710,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,382.95,87,1,1,0
+20711,Amsterdam,Izmir,Madrid Barajas,Istanbul Airport,Air France,Air,184.95,743,2,1,0
+20712,Rome,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,372.68,631,3,0,0
+20713,Amsterdam,Madrid,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,73.17,537,1,1,0
+20714,Izmir,Berlin,London Heathrow,London Heathrow,Turkish Airlines,Air,196.92,1184,1,1,0
+20715,Izmir,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,447.1,154,3,1,0
+20716,Berlin,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,487.85,724,1,0,1
+20717,Paris,Amsterdam,Madrid Barajas,London Heathrow,Turkish Airlines,Air,496.29,288,1,1,0
+20718,Berlin,Amsterdam,Istanbul Airport,London Heathrow,British Airways,Air,40.54,989,1,1,0
+20719,London,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,83.58,301,1,1,0
+20720,Paris,Rome,London Heathrow,Madrid Barajas,Air France,Air,444.76,748,1,0,0
+20721,Amsterdam,Rome,Rome Termini,Rome Termini,Renfe,Train,257.14,1124,1,1,0
+20722,Madrid,Berlin,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,340.35,629,2,0,0
+20723,Berlin,Istanbul,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,35.17,1133,1,1,0
+20724,Rome,Istanbul,Rome Termini,Berlin HBF,Trenitalia,Train,41.95,737,1,1,1
+20725,Paris,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,50.9,1020,1,1,0
+20726,Istanbul,Munich,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,467.29,345,1,0,0
+20727,Izmir,Amsterdam,Madrid Barajas,London Heathrow,Air France,Air,189.19,772,3,1,0
+20728,Izmir,Madrid,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,99.47,529,1,1,0
+20729,Izmir,Paris,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,370.7,771,1,1,0
+20730,Amsterdam,Madrid,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,134.57,702,1,0,0
+20731,Amsterdam,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,494.39,242,1,1,1
+20732,Berlin,Amsterdam,Istanbul Airport,London Heathrow,Air France,Air,373.16,536,1,0,0
+20733,Rome,Izmir,London Heathrow,Madrid Barajas,Air France,Air,107.27,879,2,1,0
+20734,Izmir,Munich,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,38.09,449,1,1,0
+20735,Izmir,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,448.06,874,1,0,0
+20736,Izmir,Berlin,Rome Termini,Berlin HBF,Renfe,Train,462.22,389,1,0,0
+20737,Berlin,Amsterdam,London Heathrow,Istanbul Airport,British Airways,Air,431.26,770,3,0,0
+20738,Paris,Berlin,Munich ZOB,Izmir Otogar,FlixBus,Bus,30.96,901,3,1,0
+20739,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,260.02,715,1,0,0
+20740,Rome,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,294.74,1056,1,0,0
+20741,Rome,Ankara,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,370.7,167,1,1,0
+20742,Berlin,Madrid,Izmir Otogar,Izmir Otogar,FlixBus,Bus,74.65,229,3,1,0
+20743,Munich,Madrid,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,289.92,1073,2,0,0
+20744,Ankara,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,208.31,160,1,1,0
+20745,Amsterdam,London,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,205.65,778,1,0,0
+20746,Ankara,Rome,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,35.89,672,3,1,0
+20747,Izmir,Munich,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,143.21,1143,1,1,0
+20748,Paris,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,255.38,276,3,1,0
+20749,Rome,Paris,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,146.73,512,1,1,0
+20750,Izmir,Munich,Izmir Otogar,Munich ZOB,FlixBus,Bus,256.2,176,1,1,0
+20751,Rome,Izmir,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,352.02,401,2,0,0
+20752,Madrid,London,Madrid Barajas,London Heathrow,British Airways,Air,80.54,449,3,1,0
+20753,Amsterdam,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,FlixBus,Bus,234.4,273,3,1,0
+20754,Izmir,London,Rome Termini,Berlin HBF,Deutsche Bahn,Train,217.99,964,3,0,0
+20755,Madrid,Paris,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,45.98,350,2,1,0
+20756,Ankara,Madrid,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,328.52,488,1,0,0
+20757,Amsterdam,Paris,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,162.13,531,3,1,0
+20758,London,Amsterdam,London Heathrow,Madrid Barajas,Air France,Air,448.32,1071,1,0,0
+20759,Izmir,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,207.34,616,1,1,0
+20760,Berlin,Rome,Istanbul Airport,Istanbul Airport,Air France,Air,352.56,707,1,0,1
+20761,Berlin,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,199.78,789,1,1,0
+20762,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,238.06,247,1,1,0
+20763,London,Madrid,London Heathrow,Madrid Barajas,Turkish Airlines,Air,432.34,113,3,1,0
+20764,Amsterdam,Munich,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,291.91,532,1,0,0
+20765,Izmir,Rome,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,65.97,957,1,1,0
+20766,Ankara,Istanbul,Rome Termini,Rome Termini,Renfe,Train,87.42,570,1,0,0
+20767,Izmir,Istanbul,Rome Termini,Rome Termini,SNCF Voyages,Train,432.23,354,3,0,0
+20768,Istanbul,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,242.26,289,1,1,0
+20769,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,489.17,435,1,0,0
+20770,Amsterdam,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,400.37,523,1,0,0
+20771,London,Berlin,London Heathrow,Istanbul Airport,Turkish Airlines,Air,163.87,175,3,1,0
+20772,Paris,Ankara,Paris Gare de Lyon,Rome Termini,Renfe,Train,358.9,298,1,1,0
+20773,Madrid,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,248.84,1090,1,0,0
+20774,Ankara,Paris,London Heathrow,London Heathrow,British Airways,Air,235.96,720,1,0,0
+20775,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,190.57,1042,1,1,0
+20776,Paris,Izmir,Munich ZOB,Izmir Otogar,FlixBus,Bus,355.24,559,1,1,0
+20777,Munich,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,371.86,845,1,0,0
+20778,Ankara,Munich,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,116.39,665,3,1,0
+20779,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,499.46,295,2,0,0
+20780,Ankara,Amsterdam,Berlin HBF,Rome Termini,Trenitalia,Train,412.05,390,1,0,0
+20781,Berlin,Izmir,Berlin HBF,Berlin HBF,SNCF Voyages,Train,127.5,978,1,1,0
+20782,Ankara,Munich,London Heathrow,Madrid Barajas,Air France,Air,73.79,324,1,1,0
+20783,Madrid,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,352.99,378,1,0,0
+20784,Madrid,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,268.01,1148,2,0,0
+20785,Berlin,Izmir,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,491.59,116,3,1,0
+20786,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,480.18,936,3,0,0
+20787,Paris,Madrid,London Heathrow,Madrid Barajas,British Airways,Air,458.98,516,1,0,0
+20788,Rome,London,London Heathrow,London Heathrow,British Airways,Air,220.47,169,1,1,0
+20789,Paris,Amsterdam,Paris Gare de Lyon,Berlin HBF,Renfe,Train,63.82,162,2,1,0
+20790,Amsterdam,Paris,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,207.67,1127,1,1,0
+20791,Munich,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,160.55,1197,1,1,0
+20792,Rome,London,Rome Termini,Rome Termini,Trenitalia,Train,330.16,190,1,1,0
+20793,Izmir,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,277.75,811,1,1,0
+20794,Istanbul,Ankara,Rome Termini,Berlin HBF,Renfe,Train,301.88,335,2,0,0
+20795,Rome,Madrid,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,210.51,694,1,0,0
+20796,Madrid,Paris,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,49.19,1021,3,1,0
+20797,Istanbul,Madrid,Rome Termini,Rome Termini,Renfe,Train,462.35,102,1,0,0
+20798,London,Istanbul,Berlin HBF,Rome Termini,Trenitalia,Train,181.04,900,1,1,0
+20799,Izmir,Madrid,Rome Termini,Rome Termini,SNCF Voyages,Train,293.41,205,1,1,0
+20800,Berlin,London,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,495.58,911,1,0,0
+20801,London,Izmir,Berlin HBF,Rome Termini,Trenitalia,Train,143.67,152,1,1,1
+20802,Istanbul,Paris,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,77.02,212,2,1,0
+20803,Ankara,Rome,Munich ZOB,Izmir Otogar,FlixBus,Bus,57.16,296,3,1,0
+20804,Ankara,London,London Heathrow,London Heathrow,British Airways,Air,31.43,279,2,1,0
+20805,Paris,Berlin,London Heathrow,Istanbul Airport,British Airways,Air,447.98,890,1,0,0
+20806,Istanbul,Madrid,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,190.23,825,3,1,0
+20807,Berlin,Madrid,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,443.8,608,1,0,0
+20808,Ankara,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,277.11,1050,1,0,0
+20809,Amsterdam,Munich,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,325.03,176,1,1,0
+20810,Ankara,Istanbul,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,468.75,230,1,0,0
+20811,Madrid,Paris,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,115.84,757,1,1,0
+20812,Istanbul,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,186.42,511,2,1,0
+20813,London,Istanbul,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,153.67,559,1,1,0
+20814,Munich,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,65.08,1127,2,1,0
+20815,Izmir,Berlin,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,68.97,1143,1,1,0
+20816,Izmir,Munich,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,297.7,908,1,0,0
+20817,Amsterdam,Munich,Istanbul Airport,Istanbul Airport,Air France,Air,310.04,391,3,0,0
+20818,London,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,458.29,727,1,0,0
+20819,Berlin,Istanbul,London Heathrow,Istanbul Airport,Turkish Airlines,Air,239.78,1190,2,0,0
+20820,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,437.02,424,1,0,0
+20821,Madrid,London,Madrid Barajas,London Heathrow,Turkish Airlines,Air,52.5,1145,1,1,0
+20822,Madrid,Munich,Munich ZOB,Munich ZOB,Kamil Koç,Bus,200.88,324,1,0,0
+20823,Paris,Munich,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,167.33,1108,1,1,0
+20824,Munich,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,344.6,330,2,0,0
+20825,Madrid,Berlin,Madrid Barajas,London Heathrow,British Airways,Air,101.36,821,2,1,0
+20826,Berlin,Madrid,Istanbul Airport,Madrid Barajas,British Airways,Air,291.13,504,1,0,0
+20827,Istanbul,London,Istanbul Airport,London Heathrow,British Airways,Air,381.89,571,2,0,0
+20828,Istanbul,Rome,Istanbul Airport,Istanbul Airport,British Airways,Air,356.85,401,3,0,0
+20829,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,238.62,837,1,0,0
+20830,Paris,Berlin,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,265.95,69,3,1,0
+20831,Berlin,Rome,Berlin HBF,Rome Termini,Trenitalia,Train,119.73,1141,3,1,0
+20832,Madrid,Izmir,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,36.75,223,2,1,1
+20833,Berlin,London,Berlin HBF,Berlin HBF,Trenitalia,Train,445.51,1053,3,0,0
+20834,Istanbul,Ankara,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,249.1,756,2,0,0
+20835,London,Istanbul,Rome Termini,Berlin HBF,Renfe,Train,330.73,762,2,0,0
+20836,Istanbul,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,278.93,349,3,1,0
+20837,Istanbul,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,165.69,490,1,1,0
+20838,Munich,Izmir,Rome Termini,Berlin HBF,Deutsche Bahn,Train,413.52,130,1,0,0
+20839,Ankara,Istanbul,Rome Termini,Berlin HBF,Deutsche Bahn,Train,444.78,601,3,0,0
+20840,Istanbul,Paris,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,400.63,940,1,0,0
+20841,London,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,56.56,819,2,1,0
+20842,Izmir,Munich,London Heathrow,London Heathrow,Turkish Airlines,Air,279.08,188,3,1,0
+20843,Ankara,Madrid,London Heathrow,Madrid Barajas,Turkish Airlines,Air,132.24,1028,1,1,0
+20844,Istanbul,Rome,Istanbul Airport,Istanbul Airport,Air France,Air,194.69,130,1,1,0
+20845,Izmir,Rome,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,34.62,750,3,1,0
+20846,Izmir,Paris,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,124.42,463,1,1,0
+20847,Munich,Izmir,London Heathrow,Istanbul Airport,Air France,Air,446.9,205,2,1,0
+20848,Paris,Izmir,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,54.88,568,1,1,0
+20849,London,Rome,London Heathrow,Istanbul Airport,Air France,Air,305.81,841,2,1,0
+20850,Paris,Ankara,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,70.9,729,1,1,0
+20851,Paris,Berlin,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,59.08,724,2,1,0
+20852,Rome,London,Rome Termini,Rome Termini,Trenitalia,Train,329.4,86,3,1,0
+20853,Madrid,Berlin,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,426.29,926,1,0,0
+20854,Madrid,Munich,Berlin HBF,Rome Termini,SNCF Voyages,Train,261.32,102,3,1,0
+20855,Ankara,London,Rome Termini,Berlin HBF,Deutsche Bahn,Train,225.96,981,2,0,0
+20856,Paris,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,Kamil Koç,Bus,160.24,1094,1,0,0
+20857,Berlin,London,Istanbul Airport,London Heathrow,British Airways,Air,300.97,370,3,0,0
+20858,Istanbul,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,397.89,1195,3,0,0
+20859,Ankara,Madrid,Paris Gare de Lyon,Berlin HBF,Renfe,Train,384.87,694,1,0,0
+20860,Izmir,Paris,London Heathrow,Istanbul Airport,British Airways,Air,459.67,1049,2,0,0
+20861,London,Madrid,Berlin HBF,Rome Termini,Renfe,Train,480.43,329,3,0,1
+20862,Ankara,London,Rome Termini,Berlin HBF,SNCF Voyages,Train,131.38,467,1,1,0
+20863,Izmir,Istanbul,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,91.97,365,2,1,0
+20864,London,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,102.91,426,2,1,0
+20865,Ankara,London,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,339.64,400,1,0,0
+20866,Ankara,Izmir,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,497.53,738,2,0,0
+20867,London,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,198.31,879,1,0,0
+20868,Istanbul,Rome,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,108.01,333,1,1,0
+20869,Munich,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,239.96,306,1,0,0
+20870,Paris,Izmir,London Heathrow,Madrid Barajas,Turkish Airlines,Air,465.26,512,3,0,0
+20871,Rome,Berlin,Rome Termini,Berlin HBF,SNCF Voyages,Train,377.29,586,2,0,0
+20872,Paris,Berlin,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,376.82,1103,1,0,0
+20873,London,Rome,Rome Termini,Rome Termini,Renfe,Train,273.15,414,3,0,0
+20874,Paris,Rome,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,161.0,964,1,1,0
+20875,Ankara,Izmir,Rome Termini,Rome Termini,Trenitalia,Train,452.49,1041,3,0,0
+20876,Rome,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,85.22,923,1,1,0
+20877,Paris,Ankara,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,132.03,920,3,1,0
+20878,Rome,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,118.86,663,1,1,0
+20879,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,46.01,708,1,1,1
+20880,Paris,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,49.24,102,3,0,0
+20881,Izmir,Istanbul,Berlin HBF,Rome Termini,Deutsche Bahn,Train,75.52,135,1,0,1
+20882,Paris,Ankara,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,337.28,682,3,0,0
+20883,Munich,Amsterdam,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,86.65,545,3,1,0
+20884,Ankara,Madrid,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,30.57,479,1,1,0
+20885,Madrid,Izmir,Rome Termini,Berlin HBF,SNCF Voyages,Train,314.24,108,1,1,0
+20886,Berlin,Amsterdam,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,177.88,374,1,1,0
+20887,Munich,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,277.09,965,1,0,0
+20888,Munich,Rome,Munich ZOB,Munich ZOB,FlixBus,Bus,48.78,152,2,1,0
+20889,Berlin,Izmir,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,155.72,611,2,1,0
+20890,Amsterdam,Ankara,London Heathrow,Istanbul Airport,British Airways,Air,99.41,577,1,1,0
+20891,Madrid,Amsterdam,Berlin HBF,Rome Termini,Deutsche Bahn,Train,365.24,221,2,1,0
+20892,Ankara,London,Istanbul Airport,London Heathrow,British Airways,Air,422.67,894,1,0,0
+20893,Berlin,Madrid,London Heathrow,Madrid Barajas,British Airways,Air,253.61,836,1,0,0
+20894,Berlin,Rome,Berlin HBF,Rome Termini,Renfe,Train,427.66,379,1,0,0
+20895,Paris,Rome,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,434.65,515,2,0,0
+20896,Ankara,London,Amsterdam Sloterdijk,Amsterdam Sloterdijk,FlixBus,Bus,330.27,101,1,1,0
+20897,Izmir,Munich,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,344.65,901,1,0,0
+20898,Izmir,Munich,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,62.75,834,1,1,0
+20899,Izmir,Berlin,Izmir Otogar,Munich ZOB,FlixBus,Bus,194.38,1081,1,0,0
+20900,Madrid,Munich,Munich ZOB,Munich ZOB,Metro Turizm,Bus,196.63,153,1,1,0
+20901,Amsterdam,Izmir,Berlin HBF,Rome Termini,Deutsche Bahn,Train,150.95,110,2,0,0
+20902,Berlin,Munich,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,421.97,811,3,0,0
+20903,Ankara,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,493.39,664,1,0,0
+20904,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,58.54,366,1,1,0
+20905,Istanbul,Madrid,Rome Termini,Rome Termini,Renfe,Train,447.88,523,1,0,0
+20906,Ankara,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,125.37,832,1,1,1
+20907,Istanbul,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,383.52,745,1,0,0
+20908,Istanbul,Ankara,Istanbul Airport,London Heathrow,Turkish Airlines,Air,294.25,1013,3,0,0
+20909,Rome,Munich,London Heathrow,Madrid Barajas,British Airways,Air,477.59,478,1,0,0
+20910,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,431.77,298,2,1,0
+20911,Berlin,Madrid,Berlin HBF,Rome Termini,Deutsche Bahn,Train,390.76,688,2,1,0
+20912,Ankara,London,Istanbul Airport,London Heathrow,Air France,Air,313.13,953,1,1,0
+20913,Rome,Paris,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,52.14,828,1,1,0
+20914,Ankara,Madrid,London Heathrow,Madrid Barajas,British Airways,Air,109.82,63,1,1,1
+20915,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,292.89,319,1,0,0
+20916,Izmir,Paris,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,491.58,595,1,0,0
+20917,Izmir,Madrid,Berlin HBF,Rome Termini,Trenitalia,Train,200.74,392,2,1,0
+20918,Istanbul,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,176.06,422,3,1,0
+20919,Rome,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,499.55,1058,1,0,0
+20920,Munich,Paris,Madrid Barajas,London Heathrow,British Airways,Air,403.45,79,1,1,0
+20921,Paris,Berlin,London Heathrow,Madrid Barajas,British Airways,Air,188.89,522,3,1,0
+20922,London,Munich,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,61.05,275,2,1,0
+20923,London,Rome,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,239.23,1129,3,0,0
+20924,Madrid,Ankara,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,356.45,872,1,0,0
+20925,Berlin,London,Munich ZOB,Munich ZOB,FlixBus,Bus,181.51,1104,3,1,0
+20926,Paris,London,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,95.86,664,1,1,0
+20927,Paris,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,200.55,1048,1,0,0
+20928,London,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,141.98,731,1,1,0
+20929,Madrid,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,37.71,153,3,1,0
+20930,Ankara,Madrid,Berlin HBF,Rome Termini,Deutsche Bahn,Train,145.08,714,3,1,0
+20931,Munich,Madrid,Istanbul Airport,Madrid Barajas,Air France,Air,491.93,185,1,1,0
+20932,Berlin,Madrid,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,82.08,801,1,0,0
+20933,Madrid,Paris,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,44.38,274,1,1,0
+20934,Paris,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,403.9,535,1,0,0
+20935,Madrid,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,132.06,981,3,1,0
+20936,London,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,68.99,657,1,1,0
+20937,Rome,Munich,Rome Termini,Rome Termini,Renfe,Train,223.36,816,2,0,0
+20938,Paris,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,327.09,1060,1,0,0
+20939,Rome,Berlin,Madrid Barajas,Istanbul Airport,British Airways,Air,136.45,1184,1,1,0
+20940,Paris,Madrid,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,345.29,644,1,0,0
+20941,Ankara,London,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,361.53,777,1,0,0
+20942,Amsterdam,Ankara,Rome Termini,Berlin HBF,SNCF Voyages,Train,171.02,134,3,1,0
+20943,Amsterdam,Rome,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,305.52,415,2,0,0
+20944,Amsterdam,London,Rome Termini,Berlin HBF,Deutsche Bahn,Train,495.06,1024,1,0,0
+20945,Ankara,Munich,Rome Termini,Berlin HBF,Renfe,Train,498.69,447,1,0,0
+20946,Istanbul,Amsterdam,Berlin HBF,Paris Gare de Lyon,Renfe,Train,103.67,683,1,1,0
+20947,Madrid,Amsterdam,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,293.49,235,1,1,0
+20948,Paris,Munich,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,496.45,1180,1,0,0
+20949,Paris,Izmir,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,265.55,1123,1,0,0
+20950,Izmir,Ankara,Istanbul Airport,Madrid Barajas,British Airways,Air,213.67,202,2,1,0
+20951,Ankara,Madrid,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,357.62,342,2,0,0
+20952,Istanbul,Munich,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,172.58,194,1,1,0
+20953,London,Amsterdam,London Heathrow,London Heathrow,Air France,Air,414.71,927,2,0,0
+20954,Berlin,Istanbul,Berlin HBF,Rome Termini,Deutsche Bahn,Train,393.43,1129,1,0,0
+20955,Izmir,London,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,162.4,574,3,1,0
+20956,Izmir,Madrid,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,105.6,192,3,1,0
+20957,Amsterdam,Berlin,Istanbul Airport,Istanbul Airport,Air France,Air,99.66,588,1,1,0
+20958,Paris,Berlin,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,54.7,629,2,1,1
+20959,Munich,Berlin,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,360.43,889,3,0,0
+20960,Munich,Rome,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,262.75,1074,3,0,0
+20961,Madrid,Izmir,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,62.53,438,2,1,0
+20962,Amsterdam,Madrid,London Heathrow,Madrid Barajas,Air France,Air,409.77,246,1,1,0
+20963,Madrid,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,74.13,960,2,1,0
+20964,Paris,Madrid,Paris Gare de Lyon,Berlin HBF,Renfe,Train,415.41,452,1,0,0
+20965,Izmir,London,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,489.91,859,3,0,0
+20966,Madrid,Rome,Madrid Barajas,London Heathrow,Air France,Air,481.29,1052,2,0,0
+20967,London,Berlin,London Heathrow,London Heathrow,British Airways,Air,243.06,268,1,1,0
+20968,Amsterdam,Izmir,Rome Termini,Berlin HBF,Trenitalia,Train,231.98,693,1,0,0
+20969,Izmir,Amsterdam,London Heathrow,Istanbul Airport,Turkish Airlines,Air,274.52,122,2,1,0
+20970,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,341.58,742,1,0,0
+20971,Izmir,Madrid,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,246.84,290,1,1,0
+20972,Ankara,London,London Heathrow,London Heathrow,British Airways,Air,34.6,842,1,1,0
+20973,Rome,Amsterdam,Istanbul Airport,Istanbul Airport,British Airways,Air,492.58,113,1,1,0
+20974,Amsterdam,Ankara,Berlin HBF,Rome Termini,SNCF Voyages,Train,90.04,630,1,1,0
+20975,London,Istanbul,Rome Termini,Berlin HBF,Trenitalia,Train,231.51,1040,1,0,0
+20976,Madrid,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,73.43,719,3,1,0
+20977,Rome,Izmir,Izmir Otogar,Izmir Otogar,FlixBus,Bus,90.25,718,1,1,0
+20978,Istanbul,London,Istanbul Airport,London Heathrow,Air France,Air,382.08,688,1,0,0
+20979,London,Izmir,Izmir Otogar,Izmir Otogar,FlixBus,Bus,370.42,1163,1,0,0
+20980,Munich,Paris,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,375.21,1005,2,0,0
+20981,Paris,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,75.34,95,1,1,1
+20982,Rome,Izmir,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,349.84,515,2,0,0
+20983,Izmir,London,Izmir Otogar,Izmir Otogar,FlixBus,Bus,259.02,839,2,1,0
+20984,Paris,London,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,112.78,388,2,1,0
+20985,Paris,Istanbul,Paris Gare de Lyon,Rome Termini,Renfe,Train,439.35,466,2,0,0
+20986,Munich,Madrid,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,369.57,950,1,0,0
+20987,Istanbul,Izmir,Berlin HBF,Berlin HBF,Renfe,Train,359.2,1108,1,0,0
+20988,London,Munich,London Heathrow,London Heathrow,British Airways,Air,54.0,564,1,1,0
+20989,London,Berlin,London Heathrow,Madrid Barajas,Air France,Air,446.16,702,2,0,0
+20990,Ankara,Madrid,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,131.0,779,3,1,0
+20991,Paris,Rome,Madrid Barajas,Istanbul Airport,British Airways,Air,287.52,813,1,0,0
+20992,Amsterdam,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,415.5,712,1,0,0
+20993,Amsterdam,Munich,Rome Termini,Rome Termini,Deutsche Bahn,Train,85.85,584,2,0,0
+20994,Paris,Munich,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,339.66,373,3,0,0
+20995,Madrid,London,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,299.91,69,2,1,0
+20996,Munich,London,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,170.65,392,3,1,0
+20997,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,322.71,501,1,0,0
+20998,London,Ankara,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,305.83,194,2,1,0
+20999,Berlin,Munich,Berlin HBF,Berlin HBF,Trenitalia,Train,180.07,1054,1,1,0
+21000,Madrid,Paris,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,325.95,257,1,1,0
+21001,Izmir,Berlin,Izmir Otogar,Munich ZOB,FlixBus,Bus,147.34,1153,3,1,0
+21002,Paris,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,396.48,858,1,0,0
+21003,Istanbul,Paris,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,102.41,876,2,1,0
+21004,Ankara,Munich,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,32.07,697,1,1,0
+21005,Paris,Amsterdam,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,337.37,183,1,1,0
+21006,Istanbul,Paris,Istanbul Airport,Madrid Barajas,Air France,Air,306.88,144,1,0,0
+21007,London,Madrid,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,410.6,901,1,0,0
+21008,Izmir,London,Izmir Otogar,Munich ZOB,FlixBus,Bus,192.81,1009,1,1,0
+21009,Ankara,Amsterdam,Madrid Barajas,London Heathrow,Air France,Air,413.24,215,2,0,0
+21010,Izmir,Paris,London Heathrow,Istanbul Airport,Air France,Air,107.09,1153,1,1,0
+21011,Amsterdam,Ankara,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,295.53,880,2,0,0
+21012,Amsterdam,Ankara,Istanbul Airport,Istanbul Airport,Air France,Air,166.79,768,1,1,0
+21013,Rome,Izmir,Rome Termini,Rome Termini,Trenitalia,Train,73.71,294,3,1,0
+21014,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,355.27,661,3,1,0
+21015,Izmir,London,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,425.66,411,2,0,0
+21016,London,Izmir,London Heathrow,London Heathrow,Air France,Air,426.41,233,2,1,0
+21017,Istanbul,Madrid,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,379.23,516,1,0,0
+21018,Ankara,Madrid,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,170.32,422,1,1,0
+21019,London,Rome,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,214.28,761,1,0,0
+21020,Paris,Munich,Paris Gare de Lyon,Rome Termini,Renfe,Train,56.71,970,3,1,0
+21021,Izmir,Berlin,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,445.76,895,1,0,0
+21022,London,Munich,London Heathrow,Madrid Barajas,Air France,Air,59.86,767,2,1,0
+21023,Rome,Amsterdam,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,205.21,95,3,1,0
+21024,Munich,Paris,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,371.79,338,3,0,0
+21025,Rome,Izmir,Rome Termini,Rome Termini,Trenitalia,Train,446.18,378,1,1,0
+21026,Berlin,Ankara,Istanbul Airport,London Heathrow,Air France,Air,106.59,993,1,1,1
+21027,Amsterdam,Madrid,Rome Termini,Rome Termini,Trenitalia,Train,233.49,806,3,0,0
+21028,Munich,Madrid,Berlin HBF,Berlin HBF,SNCF Voyages,Train,221.84,160,3,1,0
+21029,Berlin,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,234.47,423,1,0,0
+21030,Paris,London,London Heathrow,London Heathrow,British Airways,Air,30.32,81,1,1,1
+21031,London,Izmir,London Heathrow,London Heathrow,Air France,Air,363.03,565,1,1,0
+21032,Munich,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,437.86,137,1,1,0
+21033,Paris,Berlin,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,79.9,78,1,1,1
+21034,Izmir,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,378.19,1132,1,0,0
+21035,Amsterdam,Munich,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,236.33,634,1,0,0
+21036,Ankara,London,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,199.95,284,1,1,0
+21037,Istanbul,Izmir,Istanbul Airport,London Heathrow,British Airways,Air,461.58,615,2,0,0
+21038,Rome,London,Rome Termini,Paris Gare de Lyon,Renfe,Train,437.5,586,1,0,0
+21039,London,Berlin,London Heathrow,Istanbul Airport,Turkish Airlines,Air,250.88,805,1,0,1
+21040,Rome,London,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,280.03,933,1,0,0
+21041,London,Paris,London Heathrow,Madrid Barajas,Air France,Air,372.75,192,3,0,0
+21042,Izmir,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,158.34,694,3,1,0
+21043,Amsterdam,London,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,68.94,387,2,1,0
+21044,Munich,Madrid,Istanbul Airport,Madrid Barajas,Air France,Air,491.36,618,1,0,1
+21045,Berlin,London,Berlin HBF,Berlin HBF,Trenitalia,Train,436.71,1116,1,0,0
+21046,Amsterdam,Rome,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,244.12,73,1,1,1
+21047,Berlin,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,275.12,898,3,0,0
+21048,Amsterdam,Paris,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,159.49,373,1,1,0
+21049,Munich,Berlin,Madrid Barajas,London Heathrow,Air France,Air,199.59,340,1,0,0
+21050,Amsterdam,Izmir,Rome Termini,Rome Termini,SNCF Voyages,Train,191.31,701,1,1,0
+21051,Madrid,Paris,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,195.38,511,1,1,0
+21052,Istanbul,Munich,Rome Termini,Berlin HBF,Trenitalia,Train,274.25,226,1,1,0
+21053,Munich,Madrid,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,247.02,724,1,0,0
+21054,London,Paris,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,152.96,86,1,1,0
+21055,Madrid,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,107.81,630,2,1,0
+21056,Istanbul,Berlin,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,88.47,632,1,1,0
+21057,Paris,London,London Heathrow,London Heathrow,Air France,Air,174.51,969,1,1,0
+21058,Izmir,Ankara,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,471.07,713,1,0,1
+21059,Rome,Ankara,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,399.39,911,1,0,0
+21060,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,319.27,347,1,0,0
+21061,Amsterdam,Izmir,Rome Termini,Berlin HBF,Renfe,Train,399.49,997,1,0,0
+21062,Paris,Istanbul,Paris Gare de Lyon,Rome Termini,Renfe,Train,127.62,1174,1,1,0
+21063,Madrid,Izmir,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,56.17,920,1,1,0
+21064,Ankara,Amsterdam,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,315.39,825,1,0,0
+21065,Istanbul,Rome,Istanbul Airport,Madrid Barajas,British Airways,Air,122.76,229,2,1,0
+21066,Berlin,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,225.03,335,1,0,0
+21067,Munich,Ankara,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,138.79,936,1,1,0
+21068,Rome,Paris,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,69.46,135,1,1,1
+21069,Berlin,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,329.58,694,2,0,0
+21070,Izmir,Amsterdam,Madrid Barajas,Madrid Barajas,Air France,Air,428.69,1028,1,0,0
+21071,Madrid,Berlin,Madrid Barajas,Istanbul Airport,British Airways,Air,448.03,150,2,1,0
+21072,Istanbul,Rome,Berlin HBF,Rome Termini,Renfe,Train,476.64,1175,1,0,0
+21073,Rome,Paris,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,461.94,1091,1,0,0
+21074,Amsterdam,Rome,Madrid Barajas,Madrid Barajas,British Airways,Air,462.4,994,1,0,0
+21075,Madrid,Rome,Rome Termini,Rome Termini,Trenitalia,Train,290.18,814,1,0,0
+21076,Berlin,Munich,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,216.18,804,2,0,0
+21077,Paris,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,278.51,1134,1,0,0
+21078,London,Ankara,Rome Termini,Paris Gare de Lyon,Renfe,Train,335.95,346,3,0,0
+21079,Berlin,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,368.63,99,3,1,0
+21080,Madrid,Paris,Madrid Barajas,London Heathrow,Turkish Airlines,Air,263.0,706,1,0,0
+21081,Rome,Paris,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,387.65,173,3,0,0
+21082,Madrid,London,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,74.47,128,1,1,1
+21083,London,Madrid,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,135.84,379,1,1,0
+21084,Madrid,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,112.02,629,1,1,0
+21085,Ankara,Berlin,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,335.13,120,2,1,0
+21086,London,Munich,Munich ZOB,Munich ZOB,Metro Turizm,Bus,36.29,76,2,0,0
+21087,Ankara,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,413.97,782,2,0,0
+21088,Izmir,Munich,Madrid Barajas,Istanbul Airport,Air France,Air,175.82,1167,1,1,0
+21089,Berlin,Izmir,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,328.58,746,1,0,0
+21090,Berlin,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,193.68,727,1,0,0
+21091,Munich,Izmir,Munich ZOB,Izmir Otogar,FlixBus,Bus,309.48,337,1,0,0
+21092,London,Amsterdam,London Heathrow,Istanbul Airport,Air France,Air,117.78,972,2,1,0
+21093,Paris,London,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,89.59,635,1,1,0
+21094,Ankara,Paris,London Heathrow,Madrid Barajas,Turkish Airlines,Air,419.32,173,2,0,0
+21095,Amsterdam,Madrid,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,34.53,244,1,1,0
+21096,Madrid,Amsterdam,Madrid Barajas,London Heathrow,British Airways,Air,233.17,1182,2,0,0
+21097,Izmir,Istanbul,Paris Gare de Lyon,Rome Termini,Renfe,Train,320.07,192,2,1,0
+21098,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,137.43,296,1,1,0
+21099,Izmir,Rome,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,60.56,1186,1,1,0
+21100,Berlin,Munich,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,73.28,81,1,1,1
+21101,Istanbul,Berlin,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,112.12,558,2,1,0
+21102,Izmir,London,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,481.13,456,1,0,0
+21103,Amsterdam,Berlin,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,207.79,588,1,0,0
+21104,London,Rome,Izmir Otogar,Izmir Otogar,FlixBus,Bus,52.98,223,2,0,0
+21105,London,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,148.91,1058,1,1,0
+21106,Ankara,Berlin,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,192.86,998,1,1,0
+21107,Izmir,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,278.12,82,1,1,0
+21108,London,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,300.76,270,1,1,0
+21109,Izmir,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,88.78,335,3,1,0
+21110,Rome,Madrid,Rome Termini,Berlin HBF,SNCF Voyages,Train,54.46,1172,3,1,0
+21111,London,Munich,Paris Gare de Lyon,Rome Termini,Renfe,Train,334.6,418,1,0,0
+21112,Amsterdam,Munich,Madrid Barajas,London Heathrow,Turkish Airlines,Air,422.01,633,1,0,1
+21113,Paris,Istanbul,Madrid Barajas,Istanbul Airport,British Airways,Air,362.57,1073,1,0,0
+21114,Berlin,Munich,Izmir Otogar,Munich ZOB,FlixBus,Bus,338.8,735,1,0,0
+21115,Paris,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,392.8,212,1,1,0
+21116,Munich,Madrid,Munich ZOB,Munich ZOB,FlixBus,Bus,450.29,1168,2,0,0
+21117,Amsterdam,London,Paris Gare de Lyon,Rome Termini,Renfe,Train,319.55,882,1,1,0
+21118,Munich,Ankara,Madrid Barajas,London Heathrow,British Airways,Air,68.49,918,1,1,0
+21119,Berlin,Munich,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,119.11,354,2,1,0
+21120,Izmir,Amsterdam,London Heathrow,Istanbul Airport,Turkish Airlines,Air,387.34,784,2,0,0
+21121,Ankara,Izmir,Madrid Barajas,Istanbul Airport,Air France,Air,222.28,681,1,0,0
+21122,Munich,Paris,Munich ZOB,Munich ZOB,Metro Turizm,Bus,481.64,540,1,0,1
+21123,Izmir,Madrid,Rome Termini,Rome Termini,SNCF Voyages,Train,398.07,908,1,0,0
+21124,Madrid,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,360.49,1143,1,0,0
+21125,Istanbul,London,Istanbul Airport,London Heathrow,Air France,Air,375.57,301,1,0,0
+21126,Amsterdam,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,36.7,360,2,1,0
+21127,Ankara,Berlin,London Heathrow,Istanbul Airport,British Airways,Air,55.67,322,3,1,0
+21128,Paris,Madrid,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,451.06,1025,3,1,0
+21129,London,Izmir,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,46.35,224,1,1,1
+21130,Madrid,Ankara,Madrid Barajas,Madrid Barajas,British Airways,Air,487.56,555,1,0,0
+21131,Rome,Munich,Munich ZOB,Munich ZOB,Kamil Koç,Bus,339.06,968,1,0,0
+21132,Berlin,Madrid,Berlin HBF,Berlin HBF,Trenitalia,Train,145.58,997,3,1,0
+21133,Munich,Rome,Munich ZOB,Munich ZOB,Metro Turizm,Bus,227.48,934,1,0,0
+21134,London,Munich,Rome Termini,Rome Termini,Trenitalia,Train,52.5,238,3,1,0
+21135,Paris,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,99.94,570,1,1,0
+21136,Rome,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,31.73,132,2,1,0
+21137,Rome,Izmir,Istanbul Airport,Istanbul Airport,Air France,Air,262.81,866,2,1,0
+21138,Istanbul,Madrid,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,376.81,968,1,0,0
+21139,Munich,Ankara,Paris Gare de Lyon,Rome Termini,Renfe,Train,387.53,413,1,1,0
+21140,Amsterdam,Berlin,Amsterdam Sloterdijk,Amsterdam Sloterdijk,FlixBus,Bus,109.09,751,1,1,0
+21141,Paris,Istanbul,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,359.02,819,1,1,0
+21142,Amsterdam,Izmir,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,411.61,378,2,0,0
+21143,Istanbul,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,268.6,463,1,0,0
+21144,Istanbul,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,360.43,841,1,0,0
+21145,Izmir,Paris,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,470.01,363,3,0,0
+21146,Rome,London,London Heathrow,London Heathrow,Turkish Airlines,Air,197.88,812,1,0,0
+21147,Madrid,Ankara,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,36.73,506,1,1,1
+21148,Berlin,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,41.24,427,2,1,0
+21149,Ankara,Madrid,Rome Termini,Paris Gare de Lyon,Renfe,Train,448.04,329,3,0,0
+21150,Madrid,Istanbul,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,246.89,328,1,0,0
+21151,London,Izmir,Berlin HBF,Rome Termini,Trenitalia,Train,353.15,676,1,0,0
+21152,Amsterdam,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,378.69,207,2,1,0
+21153,London,Izmir,London Heathrow,Istanbul Airport,Turkish Airlines,Air,497.87,791,2,0,0
+21154,Munich,Berlin,London Heathrow,Istanbul Airport,Turkish Airlines,Air,458.94,848,3,0,0
+21155,Rome,Madrid,Istanbul Airport,Madrid Barajas,British Airways,Air,149.34,984,3,1,0
+21156,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,73.28,598,1,1,0
+21157,Madrid,Berlin,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,259.02,961,1,0,0
+21158,Paris,Izmir,London Heathrow,Madrid Barajas,Air France,Air,363.05,128,1,1,0
+21159,Amsterdam,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,438.06,536,3,0,0
+21160,Ankara,Rome,Berlin HBF,Rome Termini,Trenitalia,Train,65.07,1139,1,1,0
+21161,Rome,Munich,Madrid Barajas,Istanbul Airport,British Airways,Air,481.65,193,3,1,0
+21162,Amsterdam,Rome,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,129.67,326,1,1,0
+21163,London,Madrid,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,111.39,496,3,0,0
+21164,Berlin,Amsterdam,Berlin HBF,Rome Termini,Renfe,Train,349.47,975,3,0,0
+21165,Paris,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,463.6,1124,1,0,0
+21166,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,120.99,1200,3,1,0
+21167,Rome,Berlin,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,251.34,188,2,1,0
+21168,Paris,Istanbul,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,217.32,1183,1,0,1
+21169,London,Berlin,Munich ZOB,Munich ZOB,Kamil Koç,Bus,304.41,81,1,1,1
+21170,Munich,London,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,132.92,399,1,1,0
+21171,Istanbul,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,257.79,308,1,0,0
+21172,Berlin,Ankara,Berlin HBF,Paris Gare de Lyon,Renfe,Train,442.32,660,3,0,0
+21173,Ankara,Amsterdam,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,99.81,848,2,1,0
+21174,Rome,Madrid,London Heathrow,Madrid Barajas,British Airways,Air,81.71,1068,1,0,0
+21175,London,Izmir,London Heathrow,London Heathrow,Air France,Air,31.99,830,1,1,0
+21176,Berlin,Ankara,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,256.41,737,1,0,0
+21177,London,Amsterdam,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,277.0,358,2,0,0
+21178,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,217.95,206,1,0,0
+21179,Istanbul,Berlin,Istanbul Airport,Istanbul Airport,British Airways,Air,178.12,644,2,1,0
+21180,Paris,Berlin,London Heathrow,Istanbul Airport,British Airways,Air,93.2,151,2,1,0
+21181,Munich,Izmir,London Heathrow,Istanbul Airport,Air France,Air,351.56,470,1,0,0
+21182,Rome,Munich,Madrid Barajas,London Heathrow,Air France,Air,391.84,66,1,1,0
+21183,Rome,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,353.19,517,1,0,1
+21184,Ankara,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,468.22,827,1,0,0
+21185,London,Munich,London Heathrow,Istanbul Airport,British Airways,Air,462.13,1059,1,0,0
+21186,Istanbul,Munich,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,192.71,317,1,1,0
+21187,Izmir,Ankara,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,68.37,867,1,1,0
+21188,Amsterdam,Paris,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,234.98,1141,1,0,0
+21189,Madrid,Amsterdam,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,413.52,1031,2,0,0
+21190,London,Munich,Munich ZOB,Munich ZOB,FlixBus,Bus,270.75,761,3,0,0
+21191,Paris,Istanbul,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,292.66,240,1,1,0
+21192,Ankara,Munich,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,130.07,675,2,0,0
+21193,Izmir,Amsterdam,Berlin HBF,Rome Termini,Deutsche Bahn,Train,337.21,487,3,0,0
+21194,Munich,Izmir,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,387.42,795,2,0,0
+21195,Ankara,Paris,Istanbul Airport,London Heathrow,Turkish Airlines,Air,197.36,740,3,1,0
+21196,Amsterdam,Ankara,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,97.83,608,2,1,0
+21197,Paris,Munich,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,121.11,93,1,1,1
+21198,Madrid,Amsterdam,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,317.72,738,1,0,0
+21199,Madrid,Paris,Madrid Barajas,London Heathrow,Air France,Air,72.17,284,1,1,0
+21200,London,Berlin,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,200.98,197,1,1,0
+21201,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,233.98,971,1,0,0
+21202,London,Madrid,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,286.66,66,3,1,0
+21203,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,256.51,712,2,0,0
+21204,Istanbul,Paris,Istanbul Airport,London Heathrow,Air France,Air,217.25,291,2,1,0
+21205,Izmir,Munich,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,302.46,712,2,0,0
+21206,Berlin,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,273.85,675,1,0,0
+21207,London,Munich,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,377.62,530,1,0,0
+21208,Madrid,Izmir,Rome Termini,Rome Termini,Trenitalia,Train,70.28,758,1,1,0
+21209,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,202.19,205,1,1,0
+21210,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,85.54,75,2,1,0
+21211,Munich,Rome,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,367.08,1000,1,0,0
+21212,Paris,Berlin,London Heathrow,Istanbul Airport,British Airways,Air,297.99,292,2,1,0
+21213,Izmir,Istanbul,Berlin HBF,Berlin HBF,Trenitalia,Train,66.43,309,1,1,0
+21214,Rome,Madrid,Madrid Barajas,Madrid Barajas,British Airways,Air,179.51,1047,1,1,0
+21215,Paris,Amsterdam,London Heathrow,Istanbul Airport,British Airways,Air,284.8,1031,3,1,1
+21216,London,Rome,London Heathrow,Madrid Barajas,British Airways,Air,146.87,1049,2,1,0
+21217,London,Ankara,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,231.92,794,1,0,0
+21218,Madrid,Munich,Madrid Barajas,Madrid Barajas,Air France,Air,101.74,540,1,1,0
+21219,Amsterdam,Ankara,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,415.6,395,3,0,0
+21220,Berlin,Madrid,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,234.34,705,1,0,0
+21221,Izmir,Rome,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,47.63,730,1,1,0
+21222,Ankara,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,177.89,509,1,0,0
+21223,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,289.6,1163,1,0,0
+21224,Munich,Berlin,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,198.68,880,3,1,0
+21225,Berlin,Amsterdam,Berlin HBF,Rome Termini,Trenitalia,Train,234.31,1180,3,1,0
+21226,Madrid,London,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,91.09,1073,1,1,0
+21227,Amsterdam,London,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,285.07,282,3,1,0
+21228,Berlin,Munich,Munich ZOB,Munich ZOB,FlixBus,Bus,315.49,751,1,0,0
+21229,Ankara,Munich,London Heathrow,Madrid Barajas,Air France,Air,324.83,621,3,0,0
+21230,Izmir,Istanbul,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,124.77,564,2,1,0
+21231,Ankara,Munich,London Heathrow,Istanbul Airport,British Airways,Air,73.05,281,2,1,0
+21232,London,Madrid,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,139.38,657,1,1,0
+21233,Ankara,Madrid,Madrid Barajas,Madrid Barajas,British Airways,Air,288.74,1144,1,0,0
+21234,Izmir,Berlin,Madrid Barajas,London Heathrow,Turkish Airlines,Air,210.9,986,1,0,0
+21235,Ankara,London,Istanbul Airport,London Heathrow,Air France,Air,359.6,117,3,1,0
+21236,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,52.3,247,1,1,0
+21237,Istanbul,Madrid,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,492.77,390,1,0,0
+21238,Rome,London,Rome Termini,Rome Termini,Renfe,Train,170.07,536,3,1,0
+21239,Istanbul,Ankara,Istanbul Airport,London Heathrow,British Airways,Air,377.53,247,1,1,0
+21240,Istanbul,Munich,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,472.49,172,1,0,0
+21241,Rome,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,181.47,130,3,0,0
+21242,Munich,Istanbul,London Heathrow,Istanbul Airport,British Airways,Air,102.79,68,1,1,1
+21243,Paris,Rome,Istanbul Airport,Madrid Barajas,Air France,Air,308.53,991,3,0,0
+21244,Izmir,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,73.09,956,1,1,0
+21245,Berlin,Madrid,Berlin HBF,Berlin HBF,Trenitalia,Train,175.07,359,2,1,0
+21246,Berlin,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,326.45,518,1,0,0
+21247,Istanbul,Madrid,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,213.27,948,1,0,0
+21248,Madrid,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,346.67,640,1,0,0
+21249,Izmir,Berlin,Madrid Barajas,Istanbul Airport,Air France,Air,148.85,295,1,1,0
+21250,Rome,Madrid,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,37.77,294,1,0,0
+21251,Berlin,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,277.94,433,1,0,0
+21252,Madrid,Berlin,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,239.07,387,1,0,0
+21253,Munich,Paris,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,229.76,869,1,0,0
+21254,Amsterdam,Istanbul,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,257.66,795,3,1,0
+21255,London,Ankara,Rome Termini,Rome Termini,Deutsche Bahn,Train,174.84,921,3,0,0
+21256,Istanbul,Izmir,Istanbul Airport,London Heathrow,British Airways,Air,178.35,1002,1,1,0
+21257,Berlin,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,192.55,1101,1,1,0
+21258,Istanbul,Paris,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,374.84,950,1,0,0
+21259,Munich,Madrid,Istanbul Airport,Madrid Barajas,British Airways,Air,389.37,1009,1,0,0
+21260,Ankara,Istanbul,Rome Termini,Berlin HBF,Trenitalia,Train,122.06,1006,1,1,0
+21261,Madrid,Paris,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,96.5,856,1,1,0
+21262,Istanbul,Amsterdam,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,463.99,1058,1,0,0
+21263,Rome,Ankara,Rome Termini,Rome Termini,Deutsche Bahn,Train,417.91,483,2,1,0
+21264,Berlin,Ankara,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,42.82,481,1,0,0
+21265,Berlin,Rome,London Heathrow,London Heathrow,Turkish Airlines,Air,452.02,165,3,1,0
+21266,Madrid,Istanbul,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,163.56,730,1,1,0
+21267,London,Ankara,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,312.1,419,1,0,1
+21268,Izmir,Madrid,Berlin HBF,Paris Gare de Lyon,Renfe,Train,369.53,232,3,1,0
+21269,Berlin,Istanbul,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,315.23,554,2,0,0
+21270,Paris,Izmir,London Heathrow,Madrid Barajas,British Airways,Air,79.4,331,1,1,0
+21271,Paris,Berlin,London Heathrow,Madrid Barajas,British Airways,Air,337.03,493,2,1,0
+21272,Istanbul,Madrid,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,151.81,821,3,1,0
+21273,Paris,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,453.85,452,1,0,0
+21274,Berlin,Istanbul,London Heathrow,Istanbul Airport,Turkish Airlines,Air,330.76,122,1,1,0
+21275,Ankara,Amsterdam,Istanbul Airport,Madrid Barajas,Air France,Air,474.22,676,3,0,0
+21276,Izmir,Amsterdam,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,473.24,579,1,0,0
+21277,Ankara,Munich,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,95.49,88,1,1,1
+21278,London,Ankara,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,405.75,177,1,1,0
+21279,Amsterdam,London,Berlin HBF,Rome Termini,Trenitalia,Train,70.11,329,2,1,0
+21280,Istanbul,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,289.65,1145,1,0,0
+21281,Paris,London,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,365.09,968,2,0,0
+21282,Paris,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,147.91,1187,1,1,0
+21283,Munich,Rome,Rome Termini,Rome Termini,SNCF Voyages,Train,489.26,474,3,0,0
+21284,Munich,Istanbul,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,115.42,554,1,1,0
+21285,London,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,393.33,690,1,0,0
+21286,Rome,London,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,65.96,983,2,1,0
+21287,Izmir,Paris,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,37.65,677,1,1,0
+21288,Ankara,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,236.47,1138,1,1,0
+21289,London,Paris,London Heathrow,London Heathrow,British Airways,Air,65.83,328,1,1,0
+21290,London,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,338.79,830,1,1,0
+21291,Munich,Izmir,London Heathrow,Istanbul Airport,British Airways,Air,230.48,1178,1,0,0
+21292,Izmir,Ankara,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,370.49,756,3,0,0
+21293,Berlin,Rome,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,248.91,855,1,0,0
+21294,Amsterdam,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,305.06,1157,3,0,0
+21295,London,Izmir,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,76.71,116,2,1,0
+21296,Amsterdam,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,95.43,155,1,1,1
+21297,Rome,Paris,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,229.03,408,2,0,1
+21298,London,Munich,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,175.31,795,3,1,0
+21299,Istanbul,Berlin,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,413.63,148,1,1,0
+21300,Berlin,Rome,Berlin HBF,Rome Termini,Renfe,Train,372.18,891,2,0,0
+21301,Rome,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,401.41,1015,3,1,0
+21302,London,Munich,Rome Termini,Rome Termini,Trenitalia,Train,360.42,612,3,0,0
+21303,Izmir,Munich,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,144.82,500,1,1,0
+21304,Izmir,Ankara,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,125.42,644,1,1,0
+21305,Istanbul,Amsterdam,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,283.57,791,1,1,0
+21306,Rome,Izmir,Esenler Bus Terminal,Izmir Otogar,FlixBus,Bus,391.48,583,1,0,0
+21307,Madrid,Izmir,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,467.06,1095,1,0,0
+21308,Munich,Izmir,Istanbul Airport,Madrid Barajas,Air France,Air,55.46,857,1,1,0
+21309,London,Paris,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,381.55,953,1,0,0
+21310,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,379.04,431,1,1,0
+21311,Paris,Istanbul,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,427.08,312,2,0,0
+21312,Berlin,Munich,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,316.3,428,1,0,0
+21313,Ankara,London,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,210.48,889,1,0,0
+21314,Amsterdam,Berlin,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,81.26,621,1,1,0
+21315,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,227.75,647,1,0,0
+21316,Izmir,Amsterdam,Madrid Barajas,Madrid Barajas,British Airways,Air,117.5,1142,1,1,0
+21317,Istanbul,London,Istanbul Airport,London Heathrow,Air France,Air,255.41,695,1,0,0
+21318,Ankara,Madrid,Istanbul Airport,Madrid Barajas,British Airways,Air,315.2,319,1,0,0
+21319,Istanbul,Munich,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,30.76,140,2,1,0
+21320,Berlin,Rome,London Heathrow,London Heathrow,British Airways,Air,100.78,760,1,1,0
+21321,Rome,Munich,Rome Termini,Paris Gare de Lyon,Renfe,Train,123.09,1014,1,1,1
+21322,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,316.53,349,3,0,0
+21323,London,Madrid,Rome Termini,Berlin HBF,SNCF Voyages,Train,268.36,108,1,1,0
+21324,London,Madrid,Esenler Bus Terminal,Munich ZOB,Metro Turizm,Bus,473.74,510,1,0,0
+21325,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,152.53,936,1,1,0
+21326,Amsterdam,London,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,166.66,1049,3,1,0
+21327,Amsterdam,Ankara,Madrid Barajas,London Heathrow,Air France,Air,111.42,833,1,1,0
+21328,Ankara,Munich,Istanbul Airport,Madrid Barajas,Air France,Air,345.6,79,2,1,0
+21329,Istanbul,Berlin,Istanbul Airport,London Heathrow,Turkish Airlines,Air,341.01,1161,1,0,0
+21330,Munich,Rome,Istanbul Airport,Istanbul Airport,British Airways,Air,353.94,1135,2,0,0
+21331,Istanbul,Ankara,Istanbul Airport,London Heathrow,Turkish Airlines,Air,497.59,98,1,1,0
+21332,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,361.04,779,3,0,0
+21333,Munich,Ankara,Munich ZOB,Izmir Otogar,FlixBus,Bus,397.05,902,3,0,0
+21334,Amsterdam,Rome,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,192.14,978,1,1,0
+21335,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Kamil Koç,Bus,400.02,341,2,0,0
+21336,Izmir,Berlin,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,176.42,397,3,0,0
+21337,Izmir,Ankara,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,461.14,1098,1,0,0
+21338,Paris,Ankara,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,260.61,394,1,0,0
+21339,Ankara,Izmir,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,74.08,1179,3,0,0
+21340,Ankara,Izmir,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,433.61,597,1,1,0
+21341,Paris,Amsterdam,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,365.08,750,1,0,0
+21342,Munich,Amsterdam,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,40.7,1000,1,1,0
+21343,Madrid,London,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,387.09,287,1,1,0
+21344,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,352.33,271,1,1,0
+21345,Paris,Izmir,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,234.71,270,1,1,0
+21346,Amsterdam,Rome,Rome Termini,Rome Termini,SNCF Voyages,Train,154.4,967,1,1,0
+21347,Istanbul,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,384.28,100,2,1,0
+21348,Ankara,Istanbul,London Heathrow,Istanbul Airport,Air France,Air,348.32,1132,1,0,0
+21349,Paris,Izmir,Istanbul Airport,Istanbul Airport,Air France,Air,44.36,245,2,1,0
+21350,Paris,Izmir,Istanbul Airport,Madrid Barajas,Air France,Air,494.26,903,1,0,0
+21351,London,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,340.7,779,2,0,0
+21352,Madrid,Rome,Berlin HBF,Rome Termini,Renfe,Train,87.64,181,1,1,1
+21353,Paris,London,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,483.41,688,1,0,0
+21354,Madrid,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,296.83,359,1,0,0
+21355,Berlin,Ankara,Berlin HBF,Rome Termini,Renfe,Train,271.95,784,3,0,0
+21356,Istanbul,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,49.65,1087,1,1,0
+21357,Amsterdam,Madrid,Berlin HBF,Rome Termini,Deutsche Bahn,Train,38.23,184,2,1,1
+21358,Paris,Munich,London Heathrow,Madrid Barajas,British Airways,Air,237.07,429,3,0,0
+21359,Izmir,London,London Heathrow,London Heathrow,Air France,Air,128.38,916,2,1,0
+21360,London,Paris,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,352.87,748,3,0,0
+21361,Berlin,Amsterdam,London Heathrow,Istanbul Airport,British Airways,Air,340.76,522,1,0,0
+21362,Izmir,Berlin,Rome Termini,Berlin HBF,SNCF Voyages,Train,311.44,873,1,0,0
+21363,Istanbul,Rome,Rome Termini,Rome Termini,Renfe,Train,305.45,416,1,0,1
+21364,London,Ankara,London Heathrow,Istanbul Airport,British Airways,Air,172.4,120,1,1,0
+21365,Ankara,Istanbul,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,327.18,587,1,0,0
+21366,Munich,Berlin,Berlin HBF,Berlin HBF,Renfe,Train,270.0,149,3,1,0
+21367,Amsterdam,Ankara,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,252.83,838,2,0,0
+21368,Madrid,Berlin,Rome Termini,Berlin HBF,SNCF Voyages,Train,34.65,271,1,1,0
+21369,Izmir,Amsterdam,London Heathrow,Istanbul Airport,Turkish Airlines,Air,101.29,867,2,1,0
+21370,Istanbul,Paris,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,404.63,221,3,1,0
+21371,Rome,Paris,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,203.84,258,2,1,0
+21372,Munich,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,176.17,503,1,1,0
+21373,Rome,Paris,Madrid Barajas,London Heathrow,British Airways,Air,414.13,486,1,0,0
+21374,Rome,London,Rome Termini,Berlin HBF,Deutsche Bahn,Train,489.12,198,1,1,0
+21375,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,197.32,631,1,1,0
+21376,Paris,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,252.66,862,2,0,0
+21377,Paris,Ankara,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,366.53,61,1,1,0
+21378,Paris,Munich,London Heathrow,Istanbul Airport,Turkish Airlines,Air,231.8,144,2,1,0
+21379,Paris,Munich,Istanbul Airport,London Heathrow,Turkish Airlines,Air,298.58,282,1,1,0
+21380,Izmir,Munich,London Heathrow,Istanbul Airport,Turkish Airlines,Air,154.78,183,1,1,0
+21381,Munich,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,214.34,658,1,1,0
+21382,Paris,Amsterdam,Madrid Barajas,London Heathrow,Turkish Airlines,Air,393.53,577,1,0,0
+21383,Berlin,London,Berlin HBF,Berlin HBF,Renfe,Train,420.7,152,1,1,0
+21384,London,Berlin,London Heathrow,Madrid Barajas,British Airways,Air,194.18,599,2,1,0
+21385,Izmir,Ankara,Madrid Barajas,Madrid Barajas,Air France,Air,71.0,885,1,1,0
+21386,Rome,Munich,Rome Termini,Berlin HBF,Trenitalia,Train,176.05,679,1,1,0
+21387,Ankara,Rome,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,405.7,1014,1,1,0
+21388,Istanbul,Berlin,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,324.89,390,2,0,0
+21389,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,134.32,410,3,1,1
+21390,Ankara,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,124.33,278,3,1,0
+21391,Ankara,Izmir,Madrid Barajas,Madrid Barajas,Air France,Air,464.92,407,1,0,0
+21392,Rome,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,309.45,973,2,0,0
+21393,Madrid,Rome,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,201.82,746,3,1,0
+21394,Amsterdam,Madrid,Berlin HBF,Rome Termini,SNCF Voyages,Train,55.85,522,1,1,0
+21395,Madrid,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,73.05,631,1,1,0
+21396,Paris,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,419.19,150,2,1,0
+21397,London,Amsterdam,Paris Gare de Lyon,Rome Termini,Renfe,Train,57.82,448,1,1,0
+21398,Ankara,Paris,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,279.87,850,3,1,1
+21399,Istanbul,London,Istanbul Airport,London Heathrow,Air France,Air,464.06,484,1,0,0
+21400,Rome,Amsterdam,Rome Termini,Paris Gare de Lyon,Renfe,Train,136.47,327,3,1,0
+21401,Munich,Izmir,London Heathrow,London Heathrow,British Airways,Air,209.94,533,1,0,0
+21402,Paris,Munich,Paris Gare de Lyon,Rome Termini,Renfe,Train,295.67,1117,1,0,0
+21403,Paris,Rome,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,217.04,507,1,0,0
+21404,Izmir,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,186.19,87,1,1,0
+21405,Madrid,Istanbul,Paris Gare de Lyon,Rome Termini,Renfe,Train,409.19,1103,3,0,1
+21406,Amsterdam,Paris,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,268.26,1156,3,0,0
+21407,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,278.98,254,1,1,0
+21408,Ankara,Berlin,Istanbul Airport,Istanbul Airport,British Airways,Air,313.37,446,1,0,0
+21409,Amsterdam,Paris,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,452.08,133,1,1,0
+21410,Ankara,Madrid,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,346.75,107,2,1,0
+21411,Amsterdam,Istanbul,Paris Gare de Lyon,Berlin HBF,Renfe,Train,349.26,169,1,1,0
+21412,Munich,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,42.86,73,1,1,1
+21413,Madrid,Izmir,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,251.58,893,1,0,0
+21414,Madrid,Paris,Madrid Barajas,London Heathrow,Air France,Air,34.53,69,1,1,1
+21415,Paris,Rome,London Heathrow,Istanbul Airport,Air France,Air,243.23,595,1,0,0
+21416,Madrid,Rome,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,87.29,713,3,0,0
+21417,Madrid,Istanbul,Berlin HBF,Berlin HBF,SNCF Voyages,Train,285.23,795,1,0,0
+21418,Izmir,Munich,Izmir Otogar,Munich ZOB,FlixBus,Bus,190.21,998,2,0,0
+21419,Madrid,Ankara,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,162.16,947,1,1,0
+21420,Munich,Ankara,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,356.48,555,1,1,0
+21421,Madrid,Rome,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,397.86,338,2,0,0
+21422,Munich,Istanbul,Rome Termini,Rome Termini,Renfe,Train,277.19,753,1,0,0
+21423,Berlin,Izmir,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,180.32,580,2,1,0
+21424,Amsterdam,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,379.7,965,2,0,0
+21425,Izmir,Ankara,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,442.7,148,2,1,0
+21426,Madrid,Izmir,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,179.67,258,1,1,0
+21427,Berlin,Munich,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,31.45,862,1,1,0
+21428,Istanbul,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,172.54,837,1,1,0
+21429,London,Munich,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,90.44,1100,1,1,1
+21430,Ankara,Madrid,Madrid Barajas,Madrid Barajas,British Airways,Air,392.67,520,1,0,0
+21431,London,Rome,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,402.24,766,1,0,0
+21432,Munich,London,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,183.36,824,2,1,0
+21433,Amsterdam,Istanbul,London Heathrow,Istanbul Airport,British Airways,Air,201.71,582,1,0,0
+21434,Madrid,Munich,Madrid Barajas,London Heathrow,British Airways,Air,193.47,672,1,1,0
+21435,Madrid,Izmir,Izmir Otogar,Izmir Otogar,FlixBus,Bus,236.2,1168,1,0,0
+21436,Amsterdam,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,258.73,805,1,1,0
+21437,Ankara,London,Paris Gare de Lyon,Berlin HBF,Renfe,Train,137.95,375,2,1,0
+21438,Munich,Paris,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,241.2,794,1,0,1
+21439,Munich,Madrid,Munich ZOB,Munich ZOB,Metro Turizm,Bus,67.89,189,3,1,0
+21440,London,Amsterdam,Rome Termini,Berlin HBF,Deutsche Bahn,Train,193.17,76,1,1,0
+21441,Munich,Amsterdam,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,470.49,736,3,1,0
+21442,Munich,Amsterdam,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,164.93,848,3,1,0
+21443,Amsterdam,Madrid,Amsterdam Sloterdijk,Amsterdam Sloterdijk,FlixBus,Bus,38.29,1106,1,1,0
+21444,Rome,Istanbul,Rome Termini,Berlin HBF,Trenitalia,Train,478.92,114,2,1,0
+21445,Rome,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,443.93,209,3,1,0
+21446,Berlin,Madrid,Madrid Barajas,Madrid Barajas,Air France,Air,360.99,126,1,1,0
+21447,Istanbul,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,471.4,686,1,0,0
+21448,Berlin,Munich,London Heathrow,Istanbul Airport,Air France,Air,154.38,702,1,1,1
+21449,Izmir,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,386.2,567,3,0,0
+21450,Ankara,Izmir,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,291.05,1098,2,0,0
+21451,Rome,Madrid,Rome Termini,Rome Termini,SNCF Voyages,Train,48.19,737,1,1,0
+21452,Rome,Berlin,Rome Termini,Berlin HBF,Deutsche Bahn,Train,444.66,794,1,0,0
+21453,Rome,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,411.1,684,2,0,0
+21454,Rome,Berlin,Rome Termini,Berlin HBF,Deutsche Bahn,Train,68.14,329,1,1,0
+21455,Paris,Rome,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,153.5,521,1,0,0
+21456,London,Munich,London Heathrow,Madrid Barajas,British Airways,Air,162.48,616,2,1,0
+21457,Istanbul,Paris,Istanbul Airport,Istanbul Airport,British Airways,Air,483.51,311,1,0,0
+21458,London,Paris,London Heathrow,Istanbul Airport,Air France,Air,46.86,999,2,0,0
+21459,Munich,Paris,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,66.58,831,1,1,0
+21460,Munich,Istanbul,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,364.63,504,1,0,0
+21461,Istanbul,Munich,Rome Termini,Rome Termini,Renfe,Train,456.89,835,1,0,0
+21462,Madrid,Berlin,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,365.66,1200,2,0,0
+21463,Munich,Amsterdam,Rome Termini,Berlin HBF,Trenitalia,Train,396.06,540,2,1,0
+21464,Madrid,Rome,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,78.75,774,1,1,0
+21465,Istanbul,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,484.07,233,1,1,1
+21466,Madrid,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,80.63,1195,2,1,0
+21467,Munich,Ankara,Berlin HBF,Rome Termini,SNCF Voyages,Train,234.25,866,3,0,0
+21468,Paris,Izmir,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,413.59,470,1,0,0
+21469,Istanbul,Amsterdam,Paris Gare de Lyon,Rome Termini,Renfe,Train,477.33,402,3,0,0
+21470,Munich,Madrid,London Heathrow,Madrid Barajas,British Airways,Air,499.62,622,2,0,0
+21471,Rome,Ankara,Rome Termini,Paris Gare de Lyon,Renfe,Train,46.09,776,3,0,0
+21472,Madrid,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,240.1,155,1,1,0
+21473,Ankara,Munich,Rome Termini,Paris Gare de Lyon,Renfe,Train,166.62,489,2,1,0
+21474,Madrid,Rome,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,424.37,130,1,1,0
+21475,Madrid,London,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,113.07,569,1,1,0
+21476,Paris,Izmir,London Heathrow,Istanbul Airport,Turkish Airlines,Air,219.61,1005,1,1,0
+21477,Amsterdam,Madrid,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,451.69,687,1,0,1
+21478,Rome,Amsterdam,Rome Termini,Berlin HBF,Deutsche Bahn,Train,344.25,217,1,1,0
+21479,Istanbul,Amsterdam,Rome Termini,Berlin HBF,Renfe,Train,334.72,1066,2,0,0
+21480,Madrid,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,78.04,1054,1,1,0
+21481,Munich,Paris,Rome Termini,Paris Gare de Lyon,Renfe,Train,164.83,140,2,1,0
+21482,Paris,Madrid,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,436.56,718,1,1,0
+21483,London,Amsterdam,Rome Termini,Paris Gare de Lyon,Renfe,Train,341.92,348,1,0,0
+21484,Izmir,Amsterdam,Istanbul Airport,Istanbul Airport,Air France,Air,347.99,725,1,0,0
+21485,Rome,Munich,Rome Termini,Berlin HBF,Deutsche Bahn,Train,428.97,177,3,1,0
+21486,Berlin,Munich,Istanbul Airport,London Heathrow,British Airways,Air,479.4,646,1,0,0
+21487,London,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,222.62,563,1,0,0
+21488,London,Madrid,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,35.7,888,1,1,0
+21489,London,Berlin,London Heathrow,Madrid Barajas,British Airways,Air,497.28,956,1,0,0
+21490,Izmir,Paris,Izmir Otogar,Izmir Otogar,FlixBus,Bus,492.49,67,1,0,0
+21491,Izmir,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,333.5,1159,2,0,0
+21492,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,326.34,895,3,0,1
+21493,Munich,Istanbul,Berlin HBF,Rome Termini,SNCF Voyages,Train,266.57,444,3,0,0
+21494,Amsterdam,Munich,Madrid Barajas,London Heathrow,British Airways,Air,289.95,879,2,1,0
+21495,Rome,Ankara,Madrid Barajas,Istanbul Airport,British Airways,Air,443.36,833,3,0,0
+21496,Paris,Berlin,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,94.14,873,2,1,0
+21497,London,Berlin,London Heathrow,London Heathrow,Turkish Airlines,Air,321.42,1195,1,1,0
+21498,Ankara,Amsterdam,Istanbul Airport,London Heathrow,Turkish Airlines,Air,293.43,369,2,0,0
+21499,Munich,Izmir,Istanbul Airport,Madrid Barajas,British Airways,Air,177.96,914,2,1,0
+21500,Berlin,Munich,Berlin HBF,Rome Termini,SNCF Voyages,Train,428.32,400,1,0,0
+21501,Izmir,Ankara,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,38.56,98,1,1,1
+21502,Amsterdam,Ankara,Rome Termini,Berlin HBF,Renfe,Train,387.42,1076,2,0,0
+21503,Rome,London,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,147.16,924,1,1,0
+21504,London,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,477.52,1023,2,0,0
+21505,Munich,Ankara,London Heathrow,Istanbul Airport,British Airways,Air,284.94,788,2,1,0
+21506,Madrid,Munich,Madrid Barajas,Madrid Barajas,British Airways,Air,358.71,156,1,1,0
+21507,Rome,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,235.25,897,2,0,0
+21508,Munich,Amsterdam,London Heathrow,Istanbul Airport,Turkish Airlines,Air,387.93,552,1,0,0
+21509,Berlin,Istanbul,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,201.21,465,3,1,0
+21510,Madrid,Paris,Madrid Barajas,Madrid Barajas,Air France,Air,34.88,359,3,1,0
+21511,Istanbul,Paris,Istanbul Airport,London Heathrow,British Airways,Air,80.19,1083,2,1,0
+21512,Ankara,London,London Heathrow,London Heathrow,British Airways,Air,383.79,638,1,0,0
+21513,Izmir,Ankara,Berlin HBF,Berlin HBF,SNCF Voyages,Train,190.22,194,1,1,0
+21514,London,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,257.28,900,1,0,0
+21515,London,Amsterdam,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,200.05,658,3,0,0
+21516,Berlin,Rome,Berlin HBF,Rome Termini,Deutsche Bahn,Train,327.11,1101,1,0,0
+21517,Ankara,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,53.58,208,1,0,1
+21518,Munich,Ankara,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,403.75,1184,3,0,0
+21519,Ankara,Amsterdam,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,341.87,397,3,1,0
+21520,Munich,Paris,Munich ZOB,Munich ZOB,Kamil Koç,Bus,428.57,682,1,1,0
+21521,Rome,Madrid,Istanbul Airport,Madrid Barajas,British Airways,Air,400.7,1024,1,0,0
+21522,Rome,London,Rome Termini,Paris Gare de Lyon,Renfe,Train,40.28,703,3,1,0
+21523,Amsterdam,Berlin,London Heathrow,Istanbul Airport,Turkish Airlines,Air,346.92,63,1,1,0
+21524,Izmir,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,40.41,322,3,1,0
+21525,Paris,Madrid,Istanbul Airport,Madrid Barajas,Air France,Air,431.54,1048,2,1,0
+21526,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,47.68,144,1,1,1
+21527,Amsterdam,Rome,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,291.45,252,1,1,0
+21528,Izmir,London,Izmir Otogar,Izmir Otogar,FlixBus,Bus,382.41,72,1,1,0
+21529,Berlin,Paris,Madrid Barajas,Istanbul Airport,British Airways,Air,227.56,1194,1,1,0
+21530,Ankara,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,281.47,338,3,0,0
+21531,Berlin,London,Berlin HBF,Paris Gare de Lyon,Renfe,Train,422.76,541,3,0,0
+21532,Amsterdam,Munich,London Heathrow,Istanbul Airport,Turkish Airlines,Air,212.07,825,3,0,0
+21533,Amsterdam,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,426.31,438,2,0,0
+21534,Amsterdam,Madrid,Madrid Barajas,Madrid Barajas,Air France,Air,287.32,420,2,0,0
+21535,Ankara,Istanbul,London Heathrow,Istanbul Airport,Turkish Airlines,Air,153.39,390,1,1,0
+21536,Paris,London,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,35.75,764,3,1,0
+21537,Ankara,Madrid,London Heathrow,Madrid Barajas,Turkish Airlines,Air,253.1,596,1,0,0
+21538,Izmir,Paris,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,291.27,421,2,0,1
+21539,Izmir,Berlin,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,102.28,328,1,1,0
+21540,Madrid,Ankara,Rome Termini,Berlin HBF,Deutsche Bahn,Train,171.58,160,2,1,0
+21541,Izmir,Paris,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,468.75,280,3,1,0
+21542,Munich,Izmir,Istanbul Airport,Istanbul Airport,British Airways,Air,143.09,277,1,1,0
+21543,Paris,Amsterdam,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,163.47,787,1,1,0
+21544,Istanbul,Rome,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,143.69,446,1,1,0
+21545,Istanbul,Ankara,Istanbul Airport,Istanbul Airport,British Airways,Air,194.04,846,2,0,0
+21546,Madrid,Berlin,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,470.7,870,3,0,0
+21547,Berlin,Paris,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,450.11,880,1,0,0
+21548,Madrid,Ankara,Madrid Barajas,Istanbul Airport,British Airways,Air,206.04,996,1,0,0
+21549,Ankara,Munich,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,248.8,84,1,1,0
+21550,London,Istanbul,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,222.03,1145,1,0,0
+21551,Izmir,Ankara,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,212.66,1092,2,0,0
+21552,Berlin,Paris,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,455.42,581,1,0,0
+21553,Berlin,Ankara,Berlin HBF,Paris Gare de Lyon,Renfe,Train,379.08,888,2,0,0
+21554,Munich,Paris,Istanbul Airport,Istanbul Airport,Air France,Air,433.91,1155,1,0,0
+21555,Amsterdam,Berlin,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,344.76,1015,1,0,0
+21556,Istanbul,Berlin,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,321.22,1166,1,0,0
+21557,Amsterdam,Berlin,Amsterdam Sloterdijk,Munich ZOB,FlixBus,Bus,60.92,1054,1,1,0
+21558,Amsterdam,Berlin,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,365.09,534,2,0,0
+21559,Rome,Madrid,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,480.79,84,1,1,0
+21560,London,Paris,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,250.98,893,3,0,0
+21561,Istanbul,Rome,Rome Termini,Rome Termini,Renfe,Train,415.18,566,1,0,0
+21562,London,Madrid,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,280.74,1068,1,0,0
+21563,Paris,Ankara,Madrid Barajas,London Heathrow,Air France,Air,374.82,830,1,0,0
+21564,London,Istanbul,Rome Termini,Berlin HBF,SNCF Voyages,Train,75.16,919,1,1,0
+21565,Amsterdam,Rome,Berlin HBF,Rome Termini,SNCF Voyages,Train,436.27,1120,3,0,0
+21566,Paris,London,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,97.98,486,2,1,0
+21567,Munich,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,116.61,836,1,1,0
+21568,Ankara,London,Madrid Barajas,London Heathrow,British Airways,Air,52.67,936,1,1,1
+21569,Izmir,Madrid,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,455.1,145,1,1,0
+21570,Istanbul,Madrid,Paris Gare de Lyon,Berlin HBF,Renfe,Train,147.06,518,3,1,0
+21571,Izmir,Rome,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,97.24,202,1,1,1
+21572,Berlin,Ankara,London Heathrow,Madrid Barajas,Turkish Airlines,Air,325.01,174,1,1,0
+21573,Rome,Madrid,Munich ZOB,Amsterdam Sloterdijk,Metro Turizm,Bus,421.47,608,1,0,0
+21574,Berlin,London,Madrid Barajas,London Heathrow,Air France,Air,407.27,648,1,1,0
+21575,Izmir,Berlin,London Heathrow,Istanbul Airport,British Airways,Air,389.2,102,1,1,0
+21576,London,Amsterdam,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,331.23,381,3,0,0
+21577,Madrid,Paris,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,199.21,1003,1,1,0
+21578,Rome,Madrid,Rome Termini,Rome Termini,Renfe,Train,467.55,244,3,1,0
+21579,Izmir,London,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,263.77,565,2,0,0
+21580,Munich,Izmir,Berlin HBF,Berlin HBF,Renfe,Train,472.18,941,2,0,0
+21581,Berlin,Madrid,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,165.12,467,2,1,0
+21582,London,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,211.49,525,2,0,0
+21583,Istanbul,Madrid,Rome Termini,Berlin HBF,Deutsche Bahn,Train,233.7,114,2,1,0
+21584,Izmir,Istanbul,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,164.43,413,2,0,0
+21585,Rome,Berlin,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,433.55,82,1,1,0
+21586,Ankara,London,Paris Gare de Lyon,Berlin HBF,Renfe,Train,206.08,266,2,1,1
+21587,Izmir,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,361.91,428,1,0,0
+21588,Munich,Ankara,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,169.5,543,1,1,0
+21589,Paris,Amsterdam,Madrid Barajas,Istanbul Airport,Air France,Air,146.8,99,3,1,0
+21590,Amsterdam,Rome,Rome Termini,Rome Termini,SNCF Voyages,Train,193.7,762,3,1,0
+21591,Istanbul,Paris,Istanbul Airport,London Heathrow,Air France,Air,171.87,985,1,1,0
+21592,Munich,Madrid,Berlin HBF,Berlin HBF,Trenitalia,Train,467.39,567,1,0,0
+21593,London,Izmir,London Heathrow,Madrid Barajas,Air France,Air,53.43,763,1,1,0
+21594,Paris,Izmir,Istanbul Airport,London Heathrow,British Airways,Air,105.46,539,2,1,0
+21595,Berlin,Munich,Munich ZOB,Munich ZOB,Metro Turizm,Bus,414.09,176,1,1,0
+21596,Paris,London,Madrid Barajas,London Heathrow,Turkish Airlines,Air,118.33,572,1,1,0
+21597,Izmir,Madrid,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,282.49,541,2,1,0
+21598,Amsterdam,Izmir,Rome Termini,Berlin HBF,SNCF Voyages,Train,312.13,497,3,0,0
+21599,Rome,Izmir,London Heathrow,London Heathrow,Air France,Air,359.34,997,2,0,0
+21600,Amsterdam,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,130.22,957,2,1,0
+21601,London,Berlin,Berlin HBF,Berlin HBF,Renfe,Train,258.23,572,2,1,0
+21602,Munich,Berlin,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,454.2,1166,1,0,0
+21603,London,Istanbul,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,458.91,441,1,0,0
+21604,Izmir,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,230.03,405,1,0,0
+21605,Munich,Paris,Rome Termini,Paris Gare de Lyon,Renfe,Train,303.7,361,3,0,0
+21606,Izmir,Istanbul,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,402.33,1167,1,0,0
+21607,Istanbul,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,235.03,856,1,0,0
+21608,Izmir,Madrid,Berlin HBF,Rome Termini,SNCF Voyages,Train,57.51,639,3,0,0
+21609,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,113.04,867,2,1,0
+21610,Madrid,Izmir,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,347.08,239,1,1,0
+21611,Madrid,Amsterdam,Rome Termini,Berlin HBF,SNCF Voyages,Train,405.44,963,1,0,0
+21612,London,Madrid,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,263.42,91,1,1,0
+21613,Madrid,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,FlixBus,Bus,215.65,535,3,1,0
+21614,London,Amsterdam,Rome Termini,Berlin HBF,SNCF Voyages,Train,182.2,1159,3,1,0
+21615,Izmir,Rome,Istanbul Airport,Madrid Barajas,Air France,Air,490.77,822,1,0,0
+21616,Madrid,Munich,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,374.57,892,1,0,1
+21617,Berlin,Madrid,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,430.43,1172,2,0,1
+21618,London,Munich,London Heathrow,Istanbul Airport,Turkish Airlines,Air,452.12,980,1,0,1
+21619,Istanbul,Rome,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,116.7,77,1,1,1
+21620,Ankara,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,FlixBus,Bus,188.13,978,3,0,0
+21621,Berlin,Istanbul,London Heathrow,Istanbul Airport,Turkish Airlines,Air,403.73,512,1,0,0
+21622,Izmir,London,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,165.44,97,1,1,0
+21623,Berlin,Izmir,Istanbul Airport,Istanbul Airport,British Airways,Air,436.47,1007,3,0,0
+21624,Izmir,Amsterdam,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,42.12,788,3,1,0
+21625,Paris,Madrid,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,329.07,518,1,0,0
+21626,Istanbul,London,Esenler Bus Terminal,Amsterdam Sloterdijk,Metro Turizm,Bus,133.23,234,2,1,0
+21627,Izmir,Istanbul,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,398.33,1081,1,0,0
+21628,Rome,Madrid,Rome Termini,Berlin HBF,SNCF Voyages,Train,237.65,124,2,1,0
+21629,Madrid,Munich,Izmir Otogar,Munich ZOB,Kamil Koç,Bus,241.07,753,3,0,0
+21630,Ankara,Madrid,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,454.47,850,1,0,0
+21631,Ankara,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,76.45,917,1,0,0
+21632,Paris,Munich,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,418.12,812,1,0,0
+21633,Amsterdam,Munich,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,34.03,128,1,1,1
+21634,Rome,London,Istanbul Airport,London Heathrow,Air France,Air,451.12,956,1,0,0
+21635,Madrid,Berlin,Berlin HBF,Berlin HBF,SNCF Voyages,Train,367.46,427,1,0,1
+21636,Munich,Istanbul,London Heathrow,Istanbul Airport,Turkish Airlines,Air,374.55,378,1,0,0
+21637,Izmir,Rome,London Heathrow,Istanbul Airport,Turkish Airlines,Air,483.87,666,1,0,0
+21638,Rome,Madrid,Rome Termini,Paris Gare de Lyon,Renfe,Train,279.66,1013,2,0,0
+21639,Istanbul,Munich,Istanbul Airport,London Heathrow,Air France,Air,490.98,284,1,0,0
+21640,Istanbul,Munich,Berlin HBF,Berlin HBF,Renfe,Train,337.68,331,3,0,0
+21641,Amsterdam,Rome,Madrid Barajas,Istanbul Airport,British Airways,Air,154.53,616,1,1,0
+21642,Izmir,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,272.24,524,1,0,0
+21643,Istanbul,Rome,Berlin HBF,Rome Termini,Renfe,Train,32.48,1084,3,1,0
+21644,Izmir,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,175.94,1168,1,1,0
+21645,London,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,497.35,193,1,1,0
+21646,Istanbul,Izmir,Rome Termini,Berlin HBF,SNCF Voyages,Train,80.4,573,1,1,0
+21647,Ankara,Rome,Istanbul Airport,Istanbul Airport,British Airways,Air,496.98,1046,1,0,0
+21648,Amsterdam,Madrid,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,85.96,952,1,1,0
+21649,Paris,Amsterdam,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,436.24,941,1,0,0
+21650,London,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,499.68,507,1,0,0
+21651,Istanbul,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,309.22,788,3,0,0
+21652,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,387.94,1046,1,0,0
+21653,Madrid,Rome,Madrid Barajas,London Heathrow,British Airways,Air,332.26,983,3,0,0
+21654,Madrid,Istanbul,Madrid Barajas,Istanbul Airport,British Airways,Air,218.03,888,1,0,0
+21655,Madrid,Izmir,Berlin HBF,Rome Termini,SNCF Voyages,Train,248.23,1025,1,0,0
+21656,Berlin,London,Berlin HBF,Rome Termini,Trenitalia,Train,168.27,960,1,1,0
+21657,Paris,Ankara,Paris Gare de Lyon,Rome Termini,Renfe,Train,195.07,246,3,1,0
+21658,Istanbul,Madrid,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,92.59,510,1,1,0
+21659,Paris,Rome,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,430.68,400,1,1,0
+21660,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,309.36,984,2,0,0
+21661,Berlin,Paris,Istanbul Airport,London Heathrow,Turkish Airlines,Air,61.98,668,1,1,0
+21662,Amsterdam,London,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,90.92,365,1,1,0
+21663,Ankara,Amsterdam,Berlin HBF,Rome Termini,Trenitalia,Train,141.2,614,1,1,0
+21664,London,Paris,London Heathrow,London Heathrow,British Airways,Air,116.51,582,2,1,0
+21665,Rome,Amsterdam,Istanbul Airport,London Heathrow,Turkish Airlines,Air,420.2,905,1,1,0
+21666,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,286.31,1060,1,1,0
+21667,Paris,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,56.8,701,1,1,0
+21668,London,Izmir,London Heathrow,Madrid Barajas,Turkish Airlines,Air,311.72,1133,3,1,0
+21669,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,275.34,281,1,1,0
+21670,Berlin,Izmir,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,362.33,1104,1,0,0
+21671,Ankara,Izmir,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,202.54,97,1,1,0
+21672,Madrid,London,Rome Termini,Rome Termini,Deutsche Bahn,Train,229.17,753,3,0,0
+21673,Izmir,Amsterdam,Rome Termini,Berlin HBF,Trenitalia,Train,309.45,570,2,0,0
+21674,Ankara,Paris,Madrid Barajas,Madrid Barajas,British Airways,Air,302.51,313,2,0,0
+21675,Paris,Rome,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,79.56,142,1,1,1
+21676,Munich,London,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,148.77,180,1,1,1
+21677,Berlin,Munich,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,317.18,621,1,0,0
+21678,Madrid,Rome,Berlin HBF,Rome Termini,Renfe,Train,263.24,726,2,0,0
+21679,Berlin,Amsterdam,Berlin HBF,Rome Termini,SNCF Voyages,Train,282.65,354,2,0,0
+21680,Ankara,Rome,Rome Termini,Rome Termini,Deutsche Bahn,Train,179.62,1074,2,1,0
+21681,Amsterdam,Ankara,London Heathrow,London Heathrow,Air France,Air,125.58,710,1,1,0
+21682,London,Paris,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,276.3,1116,1,0,0
+21683,Ankara,Izmir,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,49.53,121,3,1,0
+21684,Berlin,Munich,Munich ZOB,Munich ZOB,Metro Turizm,Bus,433.65,393,3,1,0
+21685,Madrid,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,416.08,404,1,1,0
+21686,Madrid,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,67.44,786,3,0,0
+21687,Berlin,Rome,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,490.39,338,1,0,0
+21688,Madrid,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,313.98,773,3,0,0
+21689,Rome,Munich,Izmir Otogar,Munich ZOB,FlixBus,Bus,69.11,124,1,1,1
+21690,Istanbul,Berlin,Istanbul Airport,Istanbul Airport,British Airways,Air,423.27,1031,3,0,0
+21691,Paris,Munich,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,121.45,289,1,1,0
+21692,Rome,Madrid,London Heathrow,Madrid Barajas,Turkish Airlines,Air,324.4,221,2,1,0
+21693,Madrid,London,Rome Termini,Paris Gare de Lyon,Renfe,Train,325.87,1046,1,0,0
+21694,Istanbul,Munich,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,84.9,333,2,1,0
+21695,London,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,317.82,1070,2,0,1
+21696,Madrid,Paris,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,497.38,479,1,0,0
+21697,Istanbul,Madrid,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,35.43,712,1,0,0
+21698,Amsterdam,Izmir,Madrid Barajas,Madrid Barajas,British Airways,Air,421.53,643,3,0,1
+21699,London,Ankara,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,92.1,554,1,1,0
+21700,Madrid,Izmir,Rome Termini,Rome Termini,Trenitalia,Train,305.81,144,1,0,0
+21701,Amsterdam,Munich,Paris Gare de Lyon,Rome Termini,Renfe,Train,142.08,126,2,1,0
+21702,Ankara,Madrid,Madrid Barajas,Madrid Barajas,Air France,Air,394.7,1157,2,0,0
+21703,Munich,Istanbul,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,175.35,930,1,1,0
+21704,Istanbul,Munich,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,278.22,1065,1,0,0
+21705,Rome,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,238.46,685,1,0,0
+21706,Rome,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,169.5,660,3,1,0
+21707,Izmir,Berlin,Berlin HBF,Berlin HBF,SNCF Voyages,Train,176.98,790,3,1,0
+21708,Berlin,Ankara,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,173.95,779,1,1,0
+21709,Munich,Berlin,London Heathrow,London Heathrow,British Airways,Air,355.55,678,2,0,0
+21710,Berlin,Madrid,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,149.77,429,1,1,0
+21711,Amsterdam,Istanbul,Rome Termini,Berlin HBF,Trenitalia,Train,147.64,736,1,1,0
+21712,Madrid,Amsterdam,Berlin HBF,Berlin HBF,SNCF Voyages,Train,75.45,390,1,1,0
+21713,Amsterdam,Izmir,Madrid Barajas,Istanbul Airport,British Airways,Air,148.98,639,1,1,1
+21714,Ankara,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,171.38,653,1,1,0
+21715,Munich,Paris,Madrid Barajas,London Heathrow,Air France,Air,131.2,734,1,1,0
+21716,Istanbul,Berlin,Rome Termini,Berlin HBF,Deutsche Bahn,Train,233.21,1181,3,0,0
+21717,Paris,Berlin,London Heathrow,Istanbul Airport,British Airways,Air,224.98,199,2,1,0
+21718,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,88.18,530,1,1,0
+21719,Rome,Berlin,Istanbul Airport,London Heathrow,Turkish Airlines,Air,407.43,337,1,0,0
+21720,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,160.85,652,1,1,0
+21721,Berlin,Izmir,Berlin HBF,Berlin HBF,SNCF Voyages,Train,172.52,549,3,1,1
+21722,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,335.9,878,2,0,0
+21723,Madrid,Amsterdam,Berlin HBF,Berlin HBF,Renfe,Train,117.06,803,1,0,1
+21724,Amsterdam,Paris,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,85.21,563,1,0,0
+21725,Rome,Paris,Madrid Barajas,Madrid Barajas,British Airways,Air,447.2,442,1,0,0
+21726,Madrid,Istanbul,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,361.51,599,3,0,0
+21727,London,Istanbul,Munich ZOB,Esenler Bus Terminal,Metro Turizm,Bus,62.11,1079,3,1,0
+21728,Istanbul,London,Rome Termini,Rome Termini,Deutsche Bahn,Train,158.28,422,2,1,0
+21729,Rome,Ankara,London Heathrow,London Heathrow,British Airways,Air,199.01,1074,1,1,0
+21730,London,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,61.13,77,1,0,1
+21731,London,Izmir,London Heathrow,Madrid Barajas,Air France,Air,245.93,672,1,0,0
+21732,Izmir,Paris,London Heathrow,Istanbul Airport,British Airways,Air,170.01,1056,3,1,0
+21733,Amsterdam,Berlin,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,188.91,799,1,1,0
+21734,Amsterdam,Madrid,Madrid Barajas,Madrid Barajas,British Airways,Air,104.83,367,1,1,0
+21735,Izmir,Berlin,Istanbul Airport,Madrid Barajas,Air France,Air,454.6,442,2,0,0
+21736,Istanbul,Rome,Rome Termini,Rome Termini,SNCF Voyages,Train,67.2,629,1,1,0
+21737,London,Amsterdam,Paris Gare de Lyon,Berlin HBF,Trenitalia,Train,282.9,1153,1,0,0
+21738,Amsterdam,Munich,Rome Termini,Rome Termini,SNCF Voyages,Train,237.74,672,2,0,0
+21739,Izmir,Munich,Madrid Barajas,London Heathrow,Air France,Air,300.75,260,3,1,0
+21740,Madrid,Munich,Madrid Barajas,London Heathrow,Turkish Airlines,Air,449.68,230,1,1,0
+21741,Berlin,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,328.44,103,1,1,0
+21742,Amsterdam,London,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,35.59,1006,1,1,1
+21743,Paris,Amsterdam,Madrid Barajas,London Heathrow,Turkish Airlines,Air,411.34,692,2,0,0
+21744,Rome,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,34.9,460,2,1,0
+21745,Istanbul,Izmir,Istanbul Airport,Madrid Barajas,British Airways,Air,110.5,350,2,1,0
+21746,Amsterdam,Madrid,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,148.8,991,2,1,0
+21747,Amsterdam,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,38.05,730,1,1,0
+21748,Paris,Ankara,Munich ZOB,Amsterdam Sloterdijk,FlixBus,Bus,403.94,88,1,1,0
+21749,Paris,Istanbul,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,43.36,804,1,1,0
+21750,Istanbul,Izmir,Istanbul Airport,Istanbul Airport,British Airways,Air,206.78,778,2,0,0
+21751,Amsterdam,Munich,Istanbul Airport,Istanbul Airport,Air France,Air,411.15,872,3,0,0
+21752,London,Berlin,Berlin HBF,Berlin HBF,Renfe,Train,397.75,551,2,0,0
+21753,Istanbul,Madrid,Istanbul Airport,Madrid Barajas,Air France,Air,69.23,1055,3,1,0
+21754,Izmir,Istanbul,Berlin HBF,Rome Termini,Deutsche Bahn,Train,69.81,914,3,1,0
+21755,Istanbul,Munich,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,213.57,303,1,0,0
+21756,Istanbul,Berlin,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,483.55,600,3,0,0
+21757,Izmir,Madrid,Izmir Otogar,Izmir Otogar,Metro Turizm,Bus,287.33,129,3,1,0
+21758,Munich,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,60.45,880,1,1,0
+21759,Paris,Ankara,London Heathrow,Madrid Barajas,Turkish Airlines,Air,329.47,178,1,1,0
+21760,Munich,Izmir,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,350.82,314,3,0,0
+21761,Rome,Munich,Izmir Otogar,Munich ZOB,Metro Turizm,Bus,483.8,757,1,0,0
+21762,Izmir,Munich,Izmir Otogar,Munich ZOB,FlixBus,Bus,115.26,639,1,1,0
+21763,Rome,Munich,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,190.07,832,3,1,0
+21764,Istanbul,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,209.98,1146,1,1,0
+21765,Amsterdam,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,446.7,1177,1,0,0
+21766,Istanbul,Berlin,Istanbul Airport,Madrid Barajas,British Airways,Air,146.99,893,1,1,0
+21767,Rome,Amsterdam,London Heathrow,London Heathrow,Air France,Air,208.29,200,1,1,0
+21768,Munich,London,Berlin HBF,Rome Termini,Renfe,Train,207.44,952,3,1,0
+21769,Madrid,Amsterdam,Madrid Barajas,London Heathrow,Air France,Air,244.83,781,3,0,0
+21770,Istanbul,Berlin,Istanbul Airport,Madrid Barajas,British Airways,Air,190.15,284,2,0,0
+21771,Rome,Berlin,Rome Termini,Berlin HBF,Renfe,Train,356.9,588,1,0,0
+21772,Izmir,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,140.48,1176,3,0,0
+21773,Ankara,Izmir,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,449.26,90,1,0,0
+21774,Munich,Paris,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,194.46,86,3,1,0
+21775,Istanbul,Madrid,Berlin HBF,Rome Termini,SNCF Voyages,Train,460.89,188,1,1,0
+21776,Rome,Madrid,London Heathrow,Madrid Barajas,British Airways,Air,292.5,477,3,0,0
+21777,Izmir,Paris,Istanbul Airport,London Heathrow,Air France,Air,209.12,667,3,0,0
+21778,Istanbul,Ankara,Istanbul Airport,London Heathrow,British Airways,Air,201.07,220,1,1,0
+21779,Amsterdam,Munich,Paris Gare de Lyon,Paris Gare de Lyon,Trenitalia,Train,259.58,77,3,1,0
+21780,Berlin,Madrid,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,128.17,100,1,1,1
+21781,Madrid,London,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,250.38,1016,2,0,0
+21782,Amsterdam,Istanbul,Madrid Barajas,Istanbul Airport,British Airways,Air,499.11,819,1,0,0
+21783,Munich,Ankara,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,129.06,936,1,1,0
+21784,Istanbul,Paris,Istanbul Airport,Istanbul Airport,British Airways,Air,382.9,798,1,0,0
+21785,Istanbul,Madrid,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,366.77,903,3,1,0
+21786,Paris,Berlin,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,417.74,449,1,0,0
+21787,Berlin,Madrid,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,286.3,1192,1,0,1
+21788,Munich,Paris,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,463.13,834,3,0,0
+21789,Izmir,Munich,Istanbul Airport,Madrid Barajas,Air France,Air,497.6,569,2,0,0
+21790,Ankara,Munich,Munich ZOB,Munich ZOB,Metro Turizm,Bus,171.39,1035,1,1,0
+21791,Madrid,Berlin,Rome Termini,Berlin HBF,Trenitalia,Train,321.22,394,1,0,0
+21792,Paris,Ankara,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Kamil Koç,Bus,78.06,783,3,1,0
+21793,Ankara,Amsterdam,Madrid Barajas,London Heathrow,Turkish Airlines,Air,483.9,682,1,1,0
+21794,Amsterdam,Paris,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,171.56,303,1,1,0
+21795,Amsterdam,Ankara,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,229.05,119,1,1,0
+21796,Munich,Ankara,London Heathrow,Istanbul Airport,Turkish Airlines,Air,33.84,1109,1,1,0
+21797,Madrid,Ankara,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,107.97,802,1,1,0
+21798,Rome,Istanbul,Rome Termini,Berlin HBF,SNCF Voyages,Train,209.94,761,3,0,0
+21799,Madrid,Munich,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,247.4,846,1,0,0
+21800,Istanbul,Izmir,Esenler Bus Terminal,Izmir Otogar,Kamil Koç,Bus,278.27,285,2,1,0
+21801,Amsterdam,Istanbul,Berlin HBF,Rome Termini,Deutsche Bahn,Train,109.34,573,1,0,0
+21802,Amsterdam,Madrid,Amsterdam Sloterdijk,Izmir Otogar,Metro Turizm,Bus,468.55,838,2,0,0
+21803,Rome,Paris,London Heathrow,Istanbul Airport,Turkish Airlines,Air,369.9,984,1,0,0
+21804,London,Rome,London Heathrow,Madrid Barajas,Turkish Airlines,Air,152.82,663,1,1,0
+21805,Istanbul,Ankara,Istanbul Airport,London Heathrow,British Airways,Air,271.17,1157,2,0,0
+21806,Paris,Berlin,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,328.72,397,1,0,0
+21807,Izmir,Madrid,Berlin HBF,Rome Termini,SNCF Voyages,Train,296.16,671,3,1,0
+21808,London,Istanbul,Berlin HBF,Rome Termini,Deutsche Bahn,Train,80.68,675,2,1,0
+21809,Izmir,Munich,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,182.24,672,1,1,0
+21810,Izmir,Madrid,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,137.92,213,1,1,1
+21811,Paris,Istanbul,Paris Gare de Lyon,Paris Gare de Lyon,Renfe,Train,129.04,228,2,1,0
+21812,Izmir,London,Madrid Barajas,London Heathrow,Air France,Air,460.28,1001,2,0,1
+21813,Paris,Rome,Paris Gare de Lyon,Rome Termini,Renfe,Train,107.25,813,2,1,0
+21814,Izmir,Amsterdam,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,129.09,272,2,0,0
+21815,Rome,Paris,Rome Termini,Paris Gare de Lyon,Renfe,Train,60.99,890,1,1,0
+21816,Berlin,London,Berlin HBF,Berlin HBF,SNCF Voyages,Train,244.82,490,1,0,0
+21817,Izmir,Rome,Berlin HBF,Rome Termini,Deutsche Bahn,Train,104.97,298,1,1,0
+21818,Paris,Rome,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,182.27,560,3,1,0
+21819,Istanbul,Munich,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,142.6,964,2,1,0
+21820,Madrid,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,110.37,518,1,1,0
+21821,Istanbul,London,Istanbul Airport,London Heathrow,Turkish Airlines,Air,238.6,677,2,0,0
+21822,Istanbul,Paris,Esenler Bus Terminal,Esenler Bus Terminal,Metro Turizm,Bus,38.51,1095,1,1,0
+21823,Berlin,Istanbul,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,158.34,1064,1,1,0
+21824,London,Istanbul,Izmir Otogar,Esenler Bus Terminal,Kamil Koç,Bus,112.88,707,1,1,0
+21825,Istanbul,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,317.76,844,1,0,0
+21826,Rome,London,Munich ZOB,Munich ZOB,Kamil Koç,Bus,410.57,900,2,0,0
+21827,Rome,Madrid,Rome Termini,Berlin HBF,SNCF Voyages,Train,335.16,283,2,0,0
+21828,Ankara,Amsterdam,Berlin HBF,Berlin HBF,SNCF Voyages,Train,281.11,919,1,0,0
+21829,Munich,Istanbul,Berlin HBF,Berlin HBF,SNCF Voyages,Train,141.2,162,1,1,1
+21830,Amsterdam,Rome,Rome Termini,Rome Termini,SNCF Voyages,Train,355.23,453,3,0,0
+21831,Berlin,Izmir,Berlin HBF,Rome Termini,Renfe,Train,138.67,1072,1,0,0
+21832,Munich,Madrid,Munich ZOB,Izmir Otogar,FlixBus,Bus,129.02,168,3,1,1
+21833,Paris,Madrid,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,72.06,972,2,1,0
+21834,Izmir,Paris,Izmir Otogar,Izmir Otogar,Kamil Koç,Bus,99.15,289,1,1,0
+21835,Madrid,Ankara,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,165.0,496,3,0,0
+21836,Istanbul,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,269.05,1141,1,0,0
+21837,Izmir,Rome,Rome Termini,Rome Termini,Deutsche Bahn,Train,262.97,340,1,0,0
+21838,Paris,Istanbul,Istanbul Airport,Istanbul Airport,Air France,Air,228.16,771,1,0,0
+21839,Amsterdam,Istanbul,Berlin HBF,Berlin HBF,Renfe,Train,110.22,206,2,1,0
+21840,Berlin,Munich,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,177.85,563,2,1,0
+21841,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,300.67,296,1,0,0
+21842,Berlin,Istanbul,London Heathrow,Istanbul Airport,British Airways,Air,68.33,1077,1,1,0
+21843,Istanbul,Berlin,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,388.23,123,1,1,0
+21844,Munich,Ankara,Munich ZOB,Munich ZOB,Metro Turizm,Bus,201.77,333,3,0,0
+21845,Berlin,Ankara,Munich ZOB,Esenler Bus Terminal,FlixBus,Bus,239.19,362,1,0,0
+21846,Istanbul,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,Kamil Koç,Bus,68.37,1009,1,1,0
+21847,Amsterdam,Istanbul,Berlin HBF,Rome Termini,Deutsche Bahn,Train,70.9,459,2,1,0
+21848,Berlin,Rome,Munich ZOB,Izmir Otogar,Metro Turizm,Bus,291.67,457,1,0,0
+21849,Istanbul,Madrid,Esenler Bus Terminal,Munich ZOB,FlixBus,Bus,107.53,1106,3,1,0
+21850,Berlin,Izmir,London Heathrow,Istanbul Airport,Air France,Air,401.36,770,3,0,0
+21851,Rome,Paris,Madrid Barajas,London Heathrow,British Airways,Air,53.17,540,2,1,0
+21852,Munich,Amsterdam,Rome Termini,Berlin HBF,Renfe,Train,379.61,1189,2,0,0
+21853,Istanbul,Rome,Berlin HBF,Rome Termini,Deutsche Bahn,Train,236.89,287,1,1,0
+21854,London,Rome,Rome Termini,Rome Termini,Deutsche Bahn,Train,462.13,491,3,0,0
+21855,London,Munich,Berlin HBF,Rome Termini,Renfe,Train,100.34,184,3,1,0
+21856,Munich,Ankara,Berlin HBF,Rome Termini,Trenitalia,Train,118.74,609,1,1,0
+21857,Izmir,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,119.45,777,1,1,0
+21858,Istanbul,Madrid,Berlin HBF,Berlin HBF,Renfe,Train,336.81,1105,1,0,0
+21859,Izmir,Paris,Istanbul Airport,London Heathrow,Air France,Air,47.05,1145,3,1,0
+21860,Rome,London,Esenler Bus Terminal,Izmir Otogar,Metro Turizm,Bus,183.89,1154,1,1,0
+21861,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,SNCF Voyages,Train,383.07,597,1,0,0
+21862,Izmir,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,FlixBus,Bus,288.86,1002,3,0,0
+21863,Berlin,Amsterdam,London Heathrow,London Heathrow,Turkish Airlines,Air,322.07,204,1,1,0
+21864,Berlin,Amsterdam,Berlin HBF,Rome Termini,Deutsche Bahn,Train,277.51,867,1,0,0
+21865,Munich,Madrid,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,451.26,352,1,1,0
+21866,Berlin,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,250.69,269,1,1,0
+21867,London,Ankara,Munich ZOB,Izmir Otogar,FlixBus,Bus,290.6,578,1,0,0
+21868,Ankara,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,47.14,375,2,1,0
+21869,Istanbul,Berlin,Rome Termini,Berlin HBF,Renfe,Train,263.59,692,1,0,0
+21870,Berlin,Rome,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,318.82,159,2,1,0
+21871,Amsterdam,Munich,Istanbul Airport,London Heathrow,British Airways,Air,345.5,1062,2,0,0
+21872,Munich,Berlin,Rome Termini,Berlin HBF,Renfe,Train,159.22,165,1,1,0
+21873,Paris,Amsterdam,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,160.69,81,3,1,0
+21874,Izmir,Istanbul,London Heathrow,Istanbul Airport,British Airways,Air,266.18,902,2,0,0
+21875,Izmir,Istanbul,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,468.9,567,3,0,0
+21876,Amsterdam,Paris,Istanbul Airport,London Heathrow,British Airways,Air,429.75,901,1,0,0
+21877,Amsterdam,Izmir,Amsterdam Sloterdijk,Izmir Otogar,Kamil Koç,Bus,90.03,648,1,1,0
+21878,London,Munich,London Heathrow,Madrid Barajas,Air France,Air,236.48,555,2,0,0
+21879,Amsterdam,London,Paris Gare de Lyon,Berlin HBF,SNCF Voyages,Train,68.59,428,1,1,0
+21880,Berlin,Istanbul,Berlin HBF,Paris Gare de Lyon,Trenitalia,Train,388.81,899,1,0,0
+21881,Amsterdam,Munich,London Heathrow,London Heathrow,Turkish Airlines,Air,74.08,431,2,1,0
+21882,Munich,London,Paris Gare de Lyon,Rome Termini,SNCF Voyages,Train,252.65,580,2,0,0
+21883,Amsterdam,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Kamil Koç,Bus,123.94,1183,1,1,0
+21884,Amsterdam,Ankara,Istanbul Airport,Madrid Barajas,British Airways,Air,38.51,575,2,0,0
+21885,Ankara,Amsterdam,Rome Termini,Berlin HBF,SNCF Voyages,Train,162.45,625,3,1,0
+21886,Paris,Munich,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,65.46,939,1,0,0
+21887,Amsterdam,London,Berlin HBF,Rome Termini,Renfe,Train,473.02,1112,2,0,0
+21888,Berlin,Amsterdam,Amsterdam Sloterdijk,Amsterdam Sloterdijk,Metro Turizm,Bus,225.29,136,2,1,0
+21889,Istanbul,Ankara,Berlin HBF,Berlin HBF,SNCF Voyages,Train,56.63,254,1,1,0
+21890,Istanbul,Amsterdam,Istanbul Airport,Madrid Barajas,Air France,Air,472.1,636,1,0,0
+21891,Istanbul,Amsterdam,Rome Termini,Berlin HBF,SNCF Voyages,Train,477.39,200,1,1,0
+21892,Amsterdam,London,Paris Gare de Lyon,Rome Termini,Renfe,Train,225.72,992,1,0,0
+21893,Paris,Munich,Madrid Barajas,London Heathrow,Turkish Airlines,Air,261.61,273,2,1,0
+21894,Ankara,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,363.16,358,3,0,0
+21895,Madrid,Ankara,Madrid Barajas,London Heathrow,Turkish Airlines,Air,91.91,104,3,1,0
+21896,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,297.78,1137,1,0,0
+21897,Istanbul,Ankara,Istanbul Airport,London Heathrow,Air France,Air,109.97,313,1,1,0
+21898,Madrid,Munich,Madrid Barajas,Madrid Barajas,Turkish Airlines,Air,269.52,177,1,1,0
+21899,Izmir,Rome,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,207.55,858,1,0,0
+21900,Madrid,Amsterdam,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,191.35,1053,1,1,0
+21901,Madrid,Berlin,Madrid Barajas,London Heathrow,Turkish Airlines,Air,321.52,377,1,0,0
+21902,London,Amsterdam,London Heathrow,London Heathrow,Air France,Air,261.36,910,1,0,0
+21903,Paris,Istanbul,Madrid Barajas,Istanbul Airport,Air France,Air,404.13,83,1,1,0
+21904,Madrid,Ankara,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,469.06,85,1,1,0
+21905,Izmir,Paris,Izmir Otogar,Amsterdam Sloterdijk,Kamil Koç,Bus,359.05,514,2,0,0
+21906,Munich,Rome,Berlin HBF,Rome Termini,Deutsche Bahn,Train,124.5,451,1,1,0
+21907,Paris,Amsterdam,Madrid Barajas,London Heathrow,British Airways,Air,142.75,405,1,1,0
+21908,Ankara,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,406.93,942,1,0,0
+21909,Istanbul,Izmir,Istanbul Airport,London Heathrow,Turkish Airlines,Air,368.39,564,1,0,0
+21910,Rome,London,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,98.68,168,2,1,0
+21911,Izmir,Rome,London Heathrow,London Heathrow,British Airways,Air,320.99,560,3,0,0
+21912,Rome,Amsterdam,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,351.68,1092,1,0,0
+21913,Paris,Rome,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,316.35,174,1,1,0
+21914,Rome,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,FlixBus,Bus,302.92,914,1,0,0
+21915,Amsterdam,Rome,Madrid Barajas,Istanbul Airport,British Airways,Air,80.8,1194,2,1,0
+21916,Berlin,Paris,Berlin HBF,Paris Gare de Lyon,Renfe,Train,161.58,235,2,1,0
+21917,London,Rome,London Heathrow,Istanbul Airport,Turkish Airlines,Air,288.07,927,1,0,0
+21918,Amsterdam,Madrid,Madrid Barajas,Madrid Barajas,Air France,Air,354.16,884,1,1,0
+21919,Munich,Ankara,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,217.33,1134,3,0,0
+21920,Ankara,Berlin,London Heathrow,Istanbul Airport,Air France,Air,77.38,645,1,1,0
+21921,London,Izmir,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,431.12,1127,3,0,0
+21922,Berlin,Rome,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,440.38,1152,1,0,0
+21923,Madrid,Rome,Rome Termini,Rome Termini,Renfe,Train,492.99,109,2,1,0
+21924,Paris,Izmir,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,196.94,267,1,1,0
+21925,Amsterdam,Berlin,Berlin HBF,Berlin HBF,Deutsche Bahn,Train,179.18,376,1,1,0
+21926,Istanbul,Berlin,Istanbul Airport,London Heathrow,Air France,Air,412.5,1124,3,0,0
+21927,Madrid,Rome,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,165.65,888,2,1,0
+21928,Rome,Istanbul,Amsterdam Sloterdijk,Esenler Bus Terminal,Metro Turizm,Bus,196.41,1126,1,1,0
+21929,Munich,Madrid,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,65.16,1163,2,1,1
+21930,Munich,Ankara,Munich ZOB,Munich ZOB,Metro Turizm,Bus,465.73,1029,1,0,0
+21931,Izmir,London,Izmir Otogar,Esenler Bus Terminal,FlixBus,Bus,332.75,883,1,0,0
+21932,Paris,Istanbul,Izmir Otogar,Esenler Bus Terminal,Metro Turizm,Bus,243.93,578,1,0,0
+21933,Ankara,Berlin,Rome Termini,Berlin HBF,Renfe,Train,424.12,60,3,1,0
+21934,Munich,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,450.57,550,1,0,0
+21935,Paris,Istanbul,Madrid Barajas,Istanbul Airport,Turkish Airlines,Air,243.93,968,2,0,0
+21936,London,Ankara,Rome Termini,Rome Termini,SNCF Voyages,Train,403.02,1161,2,0,0
+21937,Madrid,Izmir,Rome Termini,Rome Termini,Deutsche Bahn,Train,212.06,671,1,0,0
+21938,Munich,Madrid,Berlin HBF,Berlin HBF,SNCF Voyages,Train,242.57,1106,1,0,0
+21939,Izmir,Rome,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,446.65,1040,1,0,1
+21940,Rome,Istanbul,London Heathrow,Istanbul Airport,British Airways,Air,197.73,784,1,1,0
+21941,Rome,London,Madrid Barajas,London Heathrow,British Airways,Air,451.65,169,1,1,0
+21942,Ankara,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,119.01,480,2,0,1
+21943,Izmir,Amsterdam,London Heathrow,Madrid Barajas,British Airways,Air,435.74,254,1,1,0
+21944,Munich,Izmir,Munich ZOB,Izmir Otogar,Kamil Koç,Bus,490.0,435,2,0,0
+21945,Istanbul,Rome,Paris Gare de Lyon,Rome Termini,Deutsche Bahn,Train,236.07,575,2,0,0
+21946,London,Munich,London Heathrow,Istanbul Airport,Turkish Airlines,Air,43.83,1184,2,1,0
+21947,Rome,Istanbul,Rome Termini,Rome Termini,Deutsche Bahn,Train,292.51,1053,1,0,0
+21948,Rome,Istanbul,Rome Termini,Rome Termini,Deutsche Bahn,Train,419.6,619,3,0,0
+21949,Paris,Rome,Amsterdam Sloterdijk,Izmir Otogar,FlixBus,Bus,127.81,954,2,1,0
+21950,Berlin,Izmir,Munich ZOB,Izmir Otogar,FlixBus,Bus,308.87,462,3,0,0
+21951,Munich,Izmir,London Heathrow,Madrid Barajas,British Airways,Air,490.5,140,1,1,0
+21952,Paris,Istanbul,Munich ZOB,Esenler Bus Terminal,Kamil Koç,Bus,184.11,572,1,0,0
+21953,Munich,Paris,Madrid Barajas,Madrid Barajas,British Airways,Air,228.2,75,2,1,0
+21954,Rome,Berlin,Rome Termini,Berlin HBF,Deutsche Bahn,Train,334.82,495,1,0,0
+21955,Rome,Amsterdam,Rome Termini,Berlin HBF,Renfe,Train,421.88,528,1,0,0
+21956,London,Munich,Amsterdam Sloterdijk,Munich ZOB,Metro Turizm,Bus,315.68,645,1,1,0
+21957,Ankara,Istanbul,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,178.54,450,1,1,0
+21958,Izmir,Paris,Berlin HBF,Paris Gare de Lyon,Deutsche Bahn,Train,327.14,364,1,0,0
+21959,Madrid,Ankara,Madrid Barajas,Madrid Barajas,British Airways,Air,281.04,201,2,1,0
+21960,Ankara,Paris,Istanbul Airport,Istanbul Airport,British Airways,Air,403.99,219,1,1,0
+21961,Ankara,Munich,Amsterdam Sloterdijk,Munich ZOB,Kamil Koç,Bus,282.22,980,1,1,0
+21962,Istanbul,Munich,Paris Gare de Lyon,Berlin HBF,Deutsche Bahn,Train,322.26,871,2,0,1
+21963,London,Izmir,London Heathrow,Madrid Barajas,Turkish Airlines,Air,435.74,914,1,0,0
+21964,Izmir,Rome,Istanbul Airport,Madrid Barajas,British Airways,Air,272.04,491,1,0,0
+21965,Berlin,London,Berlin HBF,Rome Termini,Trenitalia,Train,47.79,221,3,1,0
+21966,Amsterdam,Berlin,Rome Termini,Berlin HBF,Deutsche Bahn,Train,127.43,1032,2,1,0
+21967,Ankara,Istanbul,Istanbul Airport,Istanbul Airport,British Airways,Air,57.51,766,1,1,0
+21968,Munich,Rome,Madrid Barajas,Madrid Barajas,British Airways,Air,164.34,933,3,1,0
+21969,Izmir,Ankara,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,132.44,406,3,1,0
+21970,Amsterdam,London,Rome Termini,Berlin HBF,Trenitalia,Train,498.62,982,2,0,0
+21971,Ankara,Izmir,Munich ZOB,Izmir Otogar,FlixBus,Bus,425.15,418,2,0,0
+21972,Istanbul,Paris,Istanbul Airport,Madrid Barajas,Turkish Airlines,Air,132.96,1197,3,1,0
+21973,London,Amsterdam,London Heathrow,Istanbul Airport,Air France,Air,334.23,510,1,0,0
+21974,Ankara,Munich,Rome Termini,Rome Termini,Renfe,Train,160.83,131,1,1,0
+21975,Madrid,Munich,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,484.43,1128,3,1,0
+21976,Madrid,London,Paris Gare de Lyon,Rome Termini,Trenitalia,Train,50.47,363,1,1,0
+21977,Ankara,Berlin,Berlin HBF,Berlin HBF,Trenitalia,Train,209.72,168,2,1,0
+21978,Madrid,Ankara,Berlin HBF,Rome Termini,Trenitalia,Train,258.78,516,1,0,0
+21979,London,Munich,Paris Gare de Lyon,Paris Gare de Lyon,SNCF Voyages,Train,306.32,295,1,1,0
+21980,Izmir,Munich,Rome Termini,Paris Gare de Lyon,Deutsche Bahn,Train,82.59,409,1,1,0
+21981,Madrid,Ankara,Rome Termini,Berlin HBF,Deutsche Bahn,Train,96.95,1032,2,1,0
+21982,Amsterdam,Paris,London Heathrow,London Heathrow,Air France,Air,101.63,942,1,1,0
+21983,Berlin,Munich,Madrid Barajas,London Heathrow,British Airways,Air,285.92,1125,1,1,0
+21984,Ankara,Berlin,Esenler Bus Terminal,Esenler Bus Terminal,FlixBus,Bus,251.32,927,3,0,0
+21985,Berlin,Ankara,London Heathrow,Madrid Barajas,British Airways,Air,478.13,708,3,0,0
+21986,Amsterdam,Munich,Istanbul Airport,Istanbul Airport,British Airways,Air,289.29,180,1,1,1
+21987,Paris,Istanbul,Madrid Barajas,Istanbul Airport,British Airways,Air,386.22,1117,1,0,0
+21988,Istanbul,Berlin,Istanbul Airport,Madrid Barajas,Air France,Air,439.2,508,2,0,0
+21989,Berlin,Rome,Esenler Bus Terminal,Munich ZOB,Kamil Koç,Bus,392.45,496,1,0,0
+21990,Izmir,Paris,Rome Termini,Paris Gare de Lyon,SNCF Voyages,Train,227.8,1076,2,0,0
+21991,Istanbul,Paris,Paris Gare de Lyon,Paris Gare de Lyon,Deutsche Bahn,Train,65.61,223,2,1,0
+21992,Istanbul,Amsterdam,Berlin HBF,Berlin HBF,Renfe,Train,329.39,606,2,0,0
+21993,Madrid,Berlin,Paris Gare de Lyon,Berlin HBF,Renfe,Train,47.37,259,1,0,0
+21994,Paris,Berlin,Istanbul Airport,Istanbul Airport,Turkish Airlines,Air,312.4,448,1,0,0
+21995,Ankara,Rome,Rome Termini,Rome Termini,Deutsche Bahn,Train,374.66,306,1,0,0
+21996,Izmir,London,Madrid Barajas,London Heathrow,Turkish Airlines,Air,297.99,317,1,0,0
+21997,Izmir,London,Izmir Otogar,Amsterdam Sloterdijk,Metro Turizm,Bus,407.38,337,1,0,1
+21998,Izmir,Madrid,Rome Termini,Rome Termini,Trenitalia,Train,86.3,767,2,1,0
+21999,Ankara,London,Rome Termini,Paris Gare de Lyon,Trenitalia,Train,281.95,758,1,0,0
+22000,Rome,Amsterdam,Esenler Bus Terminal,Amsterdam Sloterdijk,FlixBus,Bus,50.0,632,1,1,0
