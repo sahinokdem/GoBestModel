@@ -1,0 +1,702 @@
+[
+  {
+    "itineraryId": 7755,
+    "summary": "1 legs · 3 h 00 m · €0",
+    "totalLegs": 1,
+    "totalDuration": "03:00:00",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9829,
+        "serviceCode": "FL254",
+        "companyName": "FlixBus",
+        "companyMode": "Bus",
+        "originCity": "Munich",
+        "destCity": "Ankara",
+        "originStation": "Munich ZOB",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T02:04:47Z",
+        "arrival": "2025-08-17T05:04:47Z",
+        "seatTypeName": "Economy",
+        "price": 214.67
+      }
+    ]
+  },
+  {
+    "itineraryId": 7756,
+    "summary": "1 legs · 3 h 00 m · €0",
+    "totalLegs": 1,
+    "totalDuration": "03:00:00",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9829,
+        "serviceCode": "FL254",
+        "companyName": "FlixBus",
+        "companyMode": "Bus",
+        "originCity": "Munich",
+        "destCity": "Ankara",
+        "originStation": "Munich ZOB",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T02:04:47Z",
+        "arrival": "2025-08-17T05:04:47Z",
+        "seatTypeName": "Business",
+        "price": 429.34
+      }
+    ]
+  },
+  {
+    "itineraryId": 7757,
+    "summary": "1 legs · 4 h 00 m · €0",
+    "totalLegs": 1,
+    "totalDuration": "04:00:00",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10379,
+        "serviceCode": "FL674",
+        "companyName": "FlixBus",
+        "companyMode": "Bus",
+        "originCity": "Munich",
+        "destCity": "Ankara",
+        "originStation": "Munich ZOB",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T12:05:24Z",
+        "arrival": "2025-08-17T16:05:24Z",
+        "seatTypeName": "Economy",
+        "price": 100.78
+      }
+    ]
+  },
+  {
+    "itineraryId": 7758,
+    "summary": "1 legs · 4 h 00 m · €0",
+    "totalLegs": 1,
+    "totalDuration": "04:00:00",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10379,
+        "serviceCode": "FL674",
+        "companyName": "FlixBus",
+        "companyMode": "Bus",
+        "originCity": "Munich",
+        "destCity": "Ankara",
+        "originStation": "Munich ZOB",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T12:05:24Z",
+        "arrival": "2025-08-17T16:05:24Z",
+        "seatTypeName": "Business",
+        "price": 201.56
+      }
+    ]
+  },
+  {
+    "itineraryId": 7759,
+    "summary": "2 legs · 14 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "13:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9717,
+        "serviceCode": "TR725",
+        "companyName": "Trenitalia",
+        "companyMode": "Train",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Hbf",
+        "destStation": "Izmir Basmane",
+        "departure": "2025-08-17T13:49:45Z",
+        "arrival": "2025-08-17T16:49:45Z",
+        "seatTypeName": "Economy",
+        "price": 91.42
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Economy",
+        "price": 228.62
+      }
+    ]
+  },
+  {
+    "itineraryId": 7760,
+    "summary": "2 legs · 14 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "13:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9717,
+        "serviceCode": "TR725",
+        "companyName": "Trenitalia",
+        "companyMode": "Train",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Hbf",
+        "destStation": "Izmir Basmane",
+        "departure": "2025-08-17T13:49:45Z",
+        "arrival": "2025-08-17T16:49:45Z",
+        "seatTypeName": "Economy",
+        "price": 91.42
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Business",
+        "price": 457.24
+      }
+    ]
+  },
+  {
+    "itineraryId": 7761,
+    "summary": "2 legs · 14 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "13:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9717,
+        "serviceCode": "TR725",
+        "companyName": "Trenitalia",
+        "companyMode": "Train",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Hbf",
+        "destStation": "Izmir Basmane",
+        "departure": "2025-08-17T13:49:45Z",
+        "arrival": "2025-08-17T16:49:45Z",
+        "seatTypeName": "Business",
+        "price": 182.84
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Economy",
+        "price": 228.62
+      }
+    ]
+  },
+  {
+    "itineraryId": 7762,
+    "summary": "2 legs · 14 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "13:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9717,
+        "serviceCode": "TR725",
+        "companyName": "Trenitalia",
+        "companyMode": "Train",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Hbf",
+        "destStation": "Izmir Basmane",
+        "departure": "2025-08-17T13:49:45Z",
+        "arrival": "2025-08-17T16:49:45Z",
+        "seatTypeName": "Business",
+        "price": 182.84
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Business",
+        "price": 457.24
+      }
+    ]
+  },
+  {
+    "itineraryId": 7763,
+    "summary": "2 legs · 21 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "20:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9841,
+        "serviceCode": "LH422",
+        "companyName": "Lufthansa",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Berlin",
+        "originStation": "Munich Airport",
+        "destStation": "Berlin Brandenburg",
+        "departure": "2025-08-17T04:19:47Z",
+        "arrival": "2025-08-17T05:19:47Z",
+        "seatTypeName": "Economy",
+        "price": 107.35
+      },
+      {
+        "order": 2,
+        "serviceId": 10222,
+        "serviceCode": "DE933",
+        "companyName": "Deutsche Bahn",
+        "companyMode": "Train",
+        "originCity": "Berlin",
+        "destCity": "Ankara",
+        "originStation": "Berlin Hbf",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T16:05:22Z",
+        "arrival": "2025-08-18T01:05:22Z",
+        "seatTypeName": "Economy",
+        "price": 91.73
+      }
+    ]
+  },
+  {
+    "itineraryId": 7764,
+    "summary": "2 legs · 21 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "20:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9841,
+        "serviceCode": "LH422",
+        "companyName": "Lufthansa",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Berlin",
+        "originStation": "Munich Airport",
+        "destStation": "Berlin Brandenburg",
+        "departure": "2025-08-17T04:19:47Z",
+        "arrival": "2025-08-17T05:19:47Z",
+        "seatTypeName": "Economy",
+        "price": 107.35
+      },
+      {
+        "order": 2,
+        "serviceId": 10222,
+        "serviceCode": "DE933",
+        "companyName": "Deutsche Bahn",
+        "companyMode": "Train",
+        "originCity": "Berlin",
+        "destCity": "Ankara",
+        "originStation": "Berlin Hbf",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T16:05:22Z",
+        "arrival": "2025-08-18T01:05:22Z",
+        "seatTypeName": "Business",
+        "price": 183.46
+      }
+    ]
+  },
+  {
+    "itineraryId": 7765,
+    "summary": "2 legs · 21 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "20:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9841,
+        "serviceCode": "LH422",
+        "companyName": "Lufthansa",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Berlin",
+        "originStation": "Munich Airport",
+        "destStation": "Berlin Brandenburg",
+        "departure": "2025-08-17T04:19:47Z",
+        "arrival": "2025-08-17T05:19:47Z",
+        "seatTypeName": "Business",
+        "price": 214.7
+      },
+      {
+        "order": 2,
+        "serviceId": 10222,
+        "serviceCode": "DE933",
+        "companyName": "Deutsche Bahn",
+        "companyMode": "Train",
+        "originCity": "Berlin",
+        "destCity": "Ankara",
+        "originStation": "Berlin Hbf",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T16:05:22Z",
+        "arrival": "2025-08-18T01:05:22Z",
+        "seatTypeName": "Economy",
+        "price": 91.73
+      }
+    ]
+  },
+  {
+    "itineraryId": 7766,
+    "summary": "2 legs · 21 h 45 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "20:45:35",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 9841,
+        "serviceCode": "LH422",
+        "companyName": "Lufthansa",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Berlin",
+        "originStation": "Munich Airport",
+        "destStation": "Berlin Brandenburg",
+        "departure": "2025-08-17T04:19:47Z",
+        "arrival": "2025-08-17T05:19:47Z",
+        "seatTypeName": "Business",
+        "price": 214.7
+      },
+      {
+        "order": 2,
+        "serviceId": 10222,
+        "serviceCode": "DE933",
+        "companyName": "Deutsche Bahn",
+        "companyMode": "Train",
+        "originCity": "Berlin",
+        "destCity": "Ankara",
+        "originStation": "Berlin Hbf",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T16:05:22Z",
+        "arrival": "2025-08-18T01:05:22Z",
+        "seatTypeName": "Business",
+        "price": 183.46
+      }
+    ]
+  },
+  {
+    "itineraryId": 7767,
+    "summary": "2 legs · 12 h 29 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "12:29:57",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Economy",
+        "price": 212.45
+      },
+      {
+        "order": 2,
+        "serviceId": 10073,
+        "serviceCode": "NA579",
+        "companyName": "National Express",
+        "companyMode": "Bus",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Otogar",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T15:20:18Z",
+        "arrival": "2025-08-17T18:20:18Z",
+        "seatTypeName": "Economy",
+        "price": 106.23
+      }
+    ]
+  },
+  {
+    "itineraryId": 7768,
+    "summary": "2 legs · 12 h 29 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "12:29:57",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Economy",
+        "price": 212.45
+      },
+      {
+        "order": 2,
+        "serviceId": 10073,
+        "serviceCode": "NA579",
+        "companyName": "National Express",
+        "companyMode": "Bus",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Otogar",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T15:20:18Z",
+        "arrival": "2025-08-17T18:20:18Z",
+        "seatTypeName": "Business",
+        "price": 212.46
+      }
+    ]
+  },
+  {
+    "itineraryId": 7769,
+    "summary": "2 legs · 22 h 44 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "21:44:59",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Economy",
+        "price": 212.45
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Economy",
+        "price": 228.62
+      }
+    ]
+  },
+  {
+    "itineraryId": 7770,
+    "summary": "2 legs · 22 h 44 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "21:44:59",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Economy",
+        "price": 212.45
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Business",
+        "price": 457.24
+      }
+    ]
+  },
+  {
+    "itineraryId": 7771,
+    "summary": "2 legs · 12 h 29 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "12:29:57",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Business",
+        "price": 424.9
+      },
+      {
+        "order": 2,
+        "serviceId": 10073,
+        "serviceCode": "NA579",
+        "companyName": "National Express",
+        "companyMode": "Bus",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Otogar",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T15:20:18Z",
+        "arrival": "2025-08-17T18:20:18Z",
+        "seatTypeName": "Economy",
+        "price": 106.23
+      }
+    ]
+  },
+  {
+    "itineraryId": 7772,
+    "summary": "2 legs · 12 h 29 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "12:29:57",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Business",
+        "price": 424.9
+      },
+      {
+        "order": 2,
+        "serviceId": 10073,
+        "serviceCode": "NA579",
+        "companyName": "National Express",
+        "companyMode": "Bus",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Otogar",
+        "destStation": "AŞTİ",
+        "departure": "2025-08-17T15:20:18Z",
+        "arrival": "2025-08-17T18:20:18Z",
+        "seatTypeName": "Business",
+        "price": 212.46
+      }
+    ]
+  },
+  {
+    "itineraryId": 7773,
+    "summary": "2 legs · 22 h 44 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "21:44:59",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Business",
+        "price": 424.9
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Economy",
+        "price": 228.62
+      }
+    ]
+  },
+  {
+    "itineraryId": 7774,
+    "summary": "2 legs · 22 h 44 m · €0",
+    "totalLegs": 2,
+    "totalDuration": "21:44:59",
+    "legs": [
+      {
+        "order": 1,
+        "serviceId": 10175,
+        "serviceCode": "AF655",
+        "companyName": "Air France",
+        "companyMode": "Air",
+        "originCity": "Munich",
+        "destCity": "Izmir",
+        "originStation": "Munich Airport",
+        "destStation": "Izmir Adnan Menderes",
+        "departure": "2025-08-17T05:50:21Z",
+        "arrival": "2025-08-17T06:50:21Z",
+        "seatTypeName": "Business",
+        "price": 424.9
+      },
+      {
+        "order": 2,
+        "serviceId": 10116,
+        "serviceCode": "ÖB916",
+        "companyName": "ÖBB",
+        "companyMode": "Train",
+        "originCity": "Izmir",
+        "destCity": "Ankara",
+        "originStation": "Izmir Basmane",
+        "destStation": "Ankara Gar",
+        "departure": "2025-08-17T23:35:20Z",
+        "arrival": "2025-08-18T03:35:20Z",
+        "seatTypeName": "Business",
+        "price": 457.24
+      }
+    ]
+  }
+]
