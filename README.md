@@ -1,93 +1,176 @@
-# GoBestModel
+# 🤖 GoBestModel — Itinerary Reranking Service
 
+> 🇹🇷 Türkçe için: [README.tr.md](README.tr.md)
 
+GoBestModel is a machine-learning microservice that **reranks travel itineraries** by how likely a user is to engage with them, instead of sorting by price alone. It is built with FastAPI and serves a LightGBM model to the [GoBest](https://github.com/sahinokdem/GoBestBackend) backend.
 
-## Getting started
+> In short: the backend composes candidate itineraries; this service scores and reorders them so the most relevant options surface first.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+---
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## 🚀 Why This Project?
 
-## Add your files
+A travel search can return many itineraries for the same route. Sorting purely by lowest price ignores the trade-offs users actually care about — duration, number of transfers, company, and transport mode. GoBestModel learns these preferences from interaction data and reranks results accordingly.
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+It runs as a **separate microservice** so the .NET backend stays free of ML dependencies: the backend sends a list of itineraries, the service returns them ranked.
+
+---
+
+## 🧠 Quick Explanation (Non-Technical)
+
+When the backend has a list of possible trips for a search, this service:
+
+1. Looks at each itinerary's features (price, duration, transfers, company, route)
+2. Gives each one a **relevance score** using a trained model
+3. Sorts them from most to least relevant
+4. Returns the ordered list (optionally just the top *k*)
+
+**Result:** users see the trips they're most likely to choose at the top, not just the cheapest.
+
+---
+
+## 🏗️ How It Works
 
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/sahinokdem/gobestmodel.git
-git branch -M main
-git push -uf origin main
+[GoBest Backend]
+      │  POST /rerank  (list of itineraries)
+      ▼
+[GoBestModel — FastAPI]
+      │  1. Flatten each itinerary into features
+      │  2. Score with LightGBM (predict_proba)
+      │  3. Sort by score, take top_k
+      ▼
+   ranked list  ──►  back to the backend
 ```
 
-## Integrate with your tools
+- **API:** FastAPI
+- **Model:** LightGBM classifier (scikit-learn `Pipeline` with One-Hot Encoding)
+- **Serving:** model loaded once at startup via `joblib`
+- **Language:** Python
 
-- [ ] [Set up project integrations](https://gitlab.com/sahinokdem/gobestmodel/-/settings/integrations)
+---
 
-## Collaborate with your team
+## 🧩 Features Used by the Model
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+Each itinerary is flattened into a feature row:
 
-## Test and Deploy
+**Categorical (one-hot encoded):**
+`origin_city`, `dest_city`, `origin_station`, `dest_station`, `company_name`, `company_mode`
 
-Use the built-in continuous integration in GitLab.
+**Numeric:**
+`total_price`, `total_duration_min`, `total_legs`
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+**Derived:**
+`price_per_min` = `total_price / (1 + total_duration_min)` — a value-for-time signal that captures whether a trip is expensive *relative to how long it takes*.
 
-***
+The model predicts the probability of a positive interaction (e.g. a click), and that probability is used as the ranking score.
 
-# Editing this README
+---
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## 🗂️ Training Data
 
-## Suggestions for a good README
+The model is trained on a **synthetic dataset** generated by `csvWriter.py` (10k train / 2k test rows), which simulates routes across European and Turkish cities, companies, and stations. Labels (`clicked`, `booked`) are produced from simple rules (e.g. cheaper and shorter trips are more likely to be clicked/booked) with added random noise to avoid a trivially separable dataset.
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+> This is a prototype dataset to develop and validate the ranking pipeline end to end; it can later be replaced with real interaction logs from the backend.
 
-## Name
-Choose a self-explaining name for your project.
+---
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## ⚙️ Training & Evaluation
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+**Train** (`train_binary.py`):
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+```bash
+python train_binary.py --train_csv rerank_train.csv --test_csv rerank_test.csv --label clicked
+```
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+- Builds a `ColumnTransformer` (OHE for categoricals, passthrough for numerics) + `LGBMClassifier` pipeline
+- Reports **ROC-AUC** and **PR-AUC** on the test set
+- Saves the model to `models/rerank_<label>_lgbm_ohe.pkl`
+- `--label` can be `clicked` or `booked`
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+**Evaluate ranking quality** (`evaluate_ndcg.py`):
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+```bash
+python evaluate_ndcg.py --test_csv rerank_test.csv --model_path models/rerank_clicked_lgbm_ohe.pkl --label clicked
+```
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+- Computes **NDCG@10**, grouped by `(origin_city, dest_city)` — i.e. ranking quality *within each route*, which is what matters for reranking search results.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+---
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+## 🔌 API
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+### `GET /health`
+Returns whether the model is loaded and the active model path.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+### `POST /rerank`
+Takes a list of itineraries and returns them ranked.
 
-## License
-For open source projects, say how it is licensed.
+**Query params:** `top_k` (optional, return only the first *k*), `label` (optional).
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+**Request body:** a JSON array of itineraries (see `sample_itins.json`):
+
+```json
+[
+  {
+    "itineraryId": 7757,
+    "totalLegs": 1,
+    "totalDuration": "04:00:00",
+    "legs": [
+      {
+        "companyName": "FlixBus",
+        "companyMode": "Bus",
+        "originCity": "Munich",
+        "destCity": "Ankara",
+        "seatTypeName": "Economy",
+        "price": 100.78
+      }
+    ]
+  }
+]
+```
+
+**Response:**
+
+```json
+{
+  "ranked": [
+    { "itineraryId": 7757, "score": 0.83, "rank": 1 }
+  ],
+  "count": 1
+}
+```
+
+---
+
+## 🛠️ Local Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# (optional) regenerate the synthetic dataset
+python csvWriter.py
+
+# train a model
+python train_binary.py --label clicked
+
+# run the service
+uvicorn app:app --reload
+```
+
+The model path can be overridden with the `MODEL_PATH` environment variable (default: `models/rerank_clicked_lgbm_ohe.pkl`).
+
+---
+
+## 📁 Code Structure
+
+```
+app.py             – FastAPI service: /health, /rerank, feature flattening, scoring
+train_binary.py    – training pipeline (OHE + LightGBM), saves model + metadata
+evaluate_ndcg.py   – NDCG@10 evaluation grouped by route
+csvWriter.py       – synthetic dataset generator
+sample_itins.json  – example request payload
+models/            – saved model artifacts
+```
